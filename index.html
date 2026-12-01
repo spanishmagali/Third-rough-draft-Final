@@ -1,0 +1,2890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Mastery: Flags, Body Parts, Día de los Muertos, Sentence Types, Me Gusta & Me Duele (40-Question Proctored Audio Test)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        /* Allow typing and selecting inside login/teacher input fields and script preview */
+        input, textarea, select, .selectable-code {
+            -webkit-user-select: text;
+            -moz-user-select: text;
+            -ms-user-select: text;
+            user-select: text;
+        }
+        .pulse-audio {
+            animation: pulse-ring 1.25s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.96); box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.65); }
+            70% { transform: scale(1); box-shadow: 0 0 0 12px rgba(79, 70, 229, 0); }
+            100% { transform: scale(0.96); box-shadow: 0 0 0 0 rgba(79, 70, 229, 0); }
+        }
+        @keyframes target-ping {
+            0% { transform: scale(0.85); opacity: 0.9; }
+            75%, 100% { transform: scale(1.75); opacity: 0; }
+        }
+        .anatomy-pulse-ring {
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: target-ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+        }
+        @media print {
+            body { display: none !important; }
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+    <!-- Top Header -->
+    <header class="bg-indigo-700 text-white shadow-md sticky top-0 z-30">
+        <div class="max-w-4xl mx-auto px-4 py-3.5 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+            <div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <h1 class="text-lg sm:text-xl font-bold tracking-tight flex items-center gap-2">
+                        <i class="fa-solid fa-earth-americas text-amber-300 text-2xl"></i>
+                        <span>Spanish: Flags, Body, Día de los Muertos & Grammar</span>
+                    </h1>
+                    <span class="bg-rose-600/90 text-white text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full flex items-center gap-1 border border-rose-400/50">
+                        <i class="fa-solid fa-shield-halved"></i> Proctored
+                    </span>
+                </div>
+                <p class="text-indigo-200 text-xs mt-0.5">40-Question Sequential Audio & Visual Test • Auto-Synced to Google Sheets</p>
+            </div>
+
+            <!-- Score, Attempt, Strikes & Teacher Button -->
+            <div class="flex flex-wrap items-center gap-2">
+                <div id="hud-stats" class="hidden flex items-center gap-2.5 bg-indigo-800/80 px-3 py-1.5 rounded-xl border border-indigo-600">
+                    <div class="text-center">
+                        <div class="text-[10px] text-indigo-200 uppercase font-semibold">Score</div>
+                        <div class="text-sm sm:text-base font-extrabold text-amber-300" id="header-score">Hidden</div>
+                    </div>
+                    <div class="h-7 w-px bg-indigo-600"></div>
+                    <div class="text-center">
+                        <div class="text-[10px] text-indigo-200 uppercase font-semibold">Progress</div>
+                        <div class="text-sm sm:text-base font-extrabold text-white" id="header-progress">0 / 40</div>
+                    </div>
+                    <div class="h-7 w-px bg-indigo-600"></div>
+                    <div class="text-center">
+                        <div class="text-[10px] text-indigo-200 uppercase font-semibold">Attempt</div>
+                        <div class="text-sm sm:text-base font-extrabold text-sky-300" id="header-attempt">1 / 2</div>
+                    </div>
+                    <div class="h-7 w-px bg-indigo-600"></div>
+                    <div class="text-center">
+                        <div class="text-[10px] text-indigo-200 uppercase font-semibold">Strikes</div>
+                        <div class="text-sm sm:text-base font-extrabold text-emerald-300" id="header-strikes">0 / 3</div>
+                    </div>
+                </div>
+
+                <button
+                    onclick="openTeacherModal()"
+                    class="bg-indigo-900/90 hover:bg-indigo-950 text-indigo-100 border border-indigo-500/60 text-xs font-semibold px-3 py-2 rounded-xl flex items-center gap-1.5 transition cursor-pointer shadow-sm"
+                    title="Teacher Override, Reset & Google Sheets Setup"
+                >
+                    <i class="fa-solid fa-key text-amber-300"></i>
+                    <span>Teacher / Sheets</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Logged-In Student Bar -->
+        <div id="student-subbar" class="hidden bg-indigo-800/90 border-t border-indigo-600/70">
+            <div class="max-w-4xl mx-auto px-4 py-1.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <div class="flex items-center gap-2 text-indigo-100">
+                    <i class="fa-solid fa-user-graduate text-amber-300"></i>
+                    <span>Student: <strong id="display-student-name" class="text-white"></strong></span>
+                    <span class="text-indigo-400">•</span>
+                    <span>ID: <strong id="display-student-id" class="text-amber-200 font-mono"></strong></span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span id="sheet-endpoint-indicator" class="hidden sm:inline-flex items-center gap-1 text-[11px] text-emerald-300 font-medium">
+                        <i class="fa-solid fa-table"></i> Google Sheets Connected
+                    </span>
+                    <button onclick="signOutStudent()" class="text-indigo-200 hover:text-white underline font-semibold cursor-pointer">
+                        Sign Out
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="w-full bg-indigo-950 h-1.5">
+            <div id="progress-bar" class="bg-amber-400 h-1.5 transition-all duration-300" style="width: 0%"></div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-4xl w-full mx-auto px-4 py-6 flex-1">
+
+        <!-- VIEW 1: STUDENT LOGIN GATE -->
+        <section id="login-gate" class="max-w-lg mx-auto mt-4">
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden">
+                <div class="bg-gradient-to-r from-indigo-700 to-indigo-800 px-6 py-5 text-white">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
+                            <i class="fa-solid fa-lock"></i> Student Verification Required
+                        </span>
+                        <span id="cloud-status-badge" class="text-[11px] bg-white/15 px-2.5 py-0.5 rounded-full text-indigo-100">
+                            <i class="fa-solid fa-cloud"></i> Sync Ready
+                        </span>
+                    </div>
+                    <h2 class="text-xl font-extrabold mt-1">Sign In to Begin Spanish Assessment</h2>
+                    <p class="text-xs text-indigo-200 mt-1">40 Questions • Flags, Body Parts, Día de los Muertos, Sentence Types, Me Gusta & Me Duele • Auto Google Sheets Sync</p>
+                </div>
+
+                <form id="student-login-form" onsubmit="handleStudentLogin(event)" class="p-6 space-y-4">
+                    <div id="login-error-box" class="hidden bg-rose-50 border border-rose-200 text-rose-800 text-xs font-medium p-3 rounded-xl flex items-center gap-2">
+                        <i class="fa-solid fa-circle-exclamation text-rose-600"></i>
+                        <span id="login-error-text"></span>
+                    </div>
+
+                    <div>
+                        <label for="student-name-input" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
+                            Student Full Name <span class="text-rose-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                <i class="fa-solid fa-user"></i>
+                            </span>
+                            <input
+                                type="text"
+                                id="student-name-input"
+                                required
+                                placeholder="e.g., Maria Garcia"
+                                class="w-full pl-10 pr-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                            >
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="student-id-input" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
+                            School Email (@txkisd.net) <span class="text-rose-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                            <input
+                                type="email"
+                                id="student-id-input"
+                                required
+                                placeholder="e.g., mgarcia@txkisd.net"
+                                class="w-full pl-10 pr-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                            >
+                        </div>
+                        <p class="text-[11px] text-slate-500 mt-1">Only authorized <strong>@txkisd.net</strong> student email accounts may take this assessment.</p>
+                    </div>
+
+                    <!-- Proctoring Rules Disclosure -->
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs text-amber-950 space-y-1.5">
+                        <div class="font-bold text-amber-900 flex items-center gap-1.5">
+                            <i class="fa-solid fa-triangle-exclamation text-amber-600"></i> Proctored Exam Rules:
+                        </div>
+                        <ul class="list-disc pl-4 space-y-1 text-amber-900/90">
+                            <li>Questions must be answered sequentially (<strong>1 to 40</strong>) with no skipping.</li>
+                            <li>Leaving this browser tab or window adds a strike. <strong>3 strikes</strong> automatically terminates and submits your test.</li>
+                            <li>Spanish audio is capped at <strong>3 listens</strong> before answering each question.</li>
+                            <li>You are allowed a maximum of <strong>1 self-reset</strong> after completing Question 40.</li>
+                            <li>Your final grade and violation log are <strong>automatically sent to your teacher's Google Spreadsheet</strong>.</li>
+                        </ul>
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="login-submit-btn"
+                        class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm py-3 rounded-xl shadow-md transition flex items-center justify-center gap-2 cursor-pointer"
+                    >
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                        <span>Start / Resume Proctored Exam</span>
+                    </button>
+
+                    <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                        <span>Instructor setup or student reset?</span>
+                        <button type="button" onclick="openTeacherModal()" class="text-indigo-600 hover:underline font-semibold cursor-pointer">
+                            Open Teacher Portal →
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- VIEW 2: ACTIVE EXAM AREA -->
+        <section id="exam-area" class="hidden">
+
+            <!-- Quick Vocabulary & Audio Speed Bar -->
+            <div class="bg-white border border-slate-200 rounded-xl p-4 mb-5 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div id="quick-vocab-box">
+                        <h2 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+                            <i class="fa-solid fa-flag text-indigo-600"></i> Quick Spanish Flag & Geography Vocabulary
+                        </h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 mt-1.5 text-xs text-slate-600">
+                            <div><span class="font-bold text-indigo-700">Franjas</span> = Stripes • <span class="font-bold text-indigo-700">Escudo</span> = Coat of arms / Crest</div>
+                            <div><span class="font-bold text-rose-700">Rojo</span> = Red • <span class="font-bold text-amber-600">Amarillo</span> = Yellow • <span class="font-bold text-sky-700">Azul</span> = Blue</div>
+                            <div><span class="font-bold text-emerald-700">Verde</span> = Green • <span class="font-bold text-slate-800">Blanco</span> = White • <span class="font-bold text-amber-700">Sol / Estrella</span> = Sun / Star</div>
+                            <div><span class="font-bold text-purple-700">La capital</span> = Capital city • <span class="font-bold text-purple-700">La bandera</span> = The flag</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200">
+                        <label for="speech-rate" class="text-xs font-semibold text-slate-600">
+                            <i class="fa-solid fa-gauge-high text-indigo-600 mr-1"></i>Audio Speed:
+                        </label>
+                        <select id="speech-rate" class="text-xs border border-slate-300 rounded-lg px-2.5 py-1.5 bg-white font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                            <option value="0.7">Slow (0.7x)</option>
+                            <option value="0.9" selected>Normal (0.9x)</option>
+                            <option value="1.1">Fast (1.1x)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sequential Lockout Notice -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4 bg-slate-100 border border-slate-200 px-3.5 py-2 rounded-xl text-xs text-slate-600">
+                <div class="flex items-center gap-2 font-medium">
+                    <i class="fa-solid fa-lock text-indigo-600"></i>
+                    <span>Sequential Mode Active: Answer the current question to unlock the next. Mid-test reset is disabled.</span>
+                </div>
+                <span class="font-bold text-indigo-700" id="section-indicator">Section 1 of 4</span>
+            </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200">
+                        <label for="speech-rate" class="text-xs font-semibold text-slate-600">
+                            <i class="fa-solid fa-gauge-high text-indigo-600 mr-1"></i>Audio Speed:
+                        </label>
+                        <select id="speech-rate" class="text-xs border border-slate-300 rounded-lg px-2.5 py-1.5 bg-white font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                            <option value="0.7">Slow (0.7x)</option>
+                            <option value="0.9" selected>Normal (0.9x)</option>
+                            <option value="1.1">Fast (1.1x)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sequential Lockout Notice -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4 bg-slate-100 border border-slate-200 px-3.5 py-2 rounded-xl text-xs text-slate-600">
+                <div class="flex items-center gap-2 font-medium">
+                    <i class="fa-solid fa-lock text-indigo-600"></i>
+                    <span>Sequential Mode Active: Answer the current question to unlock the next. Mid-test reset is disabled.</span>
+                </div>
+                    <span class="font-bold text-indigo-700" id="section-indicator">Section 1 of 6</span>
+            </div>
+
+            <!-- Active Single Question Card -->
+            <div id="active-question-container"></div>
+
+            <!-- Completed Questions History Accordion (Review Only, Locked) -->
+            <div id="history-wrapper" class="hidden mt-6">
+                <button
+                    onclick="toggleHistory()"
+                    class="w-full bg-white hover:bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs font-bold text-slate-700 flex items-center justify-between shadow-sm transition cursor-pointer"
+                >
+                    <span class="flex items-center gap-2">
+                        <i class="fa-solid fa-clock-rotate-left text-indigo-600"></i>
+                        <span>Completed Questions Log (<span id="history-count">0</span> answered — locked)</span>
+                    </span>
+                    <i id="history-chevron" class="fa-solid fa-chevron-down text-slate-400"></i>
+                </button>
+                <div id="history-container" class="hidden space-y-3 mt-3"></div>
+            </div>
+
+            <!-- Final Results / Termination Banner -->
+            <div id="results-banner" class="hidden mt-6 rounded-2xl p-6 shadow-xl text-white text-center bg-gradient-to-br from-indigo-700 to-purple-800">
+                <div id="results-icon-badge" class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white/20 text-amber-300 text-3xl mb-3">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <h2 id="results-title" class="text-2xl font-extrabold">Exam Complete!</h2>
+                <p id="results-student-meta" class="text-xs text-indigo-200 mt-1 font-medium"></p>
+
+                <div class="text-4xl sm:text-5xl font-black text-amber-300 my-3" id="final-score-display">0 / 40 (0%)</div>
+                <p class="text-indigo-100 text-sm max-w-xl mx-auto" id="final-feedback-text"></p>
+
+                <!-- Section Breakdown Grid (6 Sections) -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 max-w-4xl mx-auto my-4 text-xs">
+                    <div class="bg-white/10 border border-white/15 rounded-xl p-2.5">
+                        <div class="text-indigo-200 font-semibold">Sec 1: Flags</div>
+                        <div class="text-base font-extrabold text-white mt-0.5" id="sec1-score-box">0 / 10</div>
+                    </div>
+                    <div class="bg-white/10 border border-white/15 rounded-xl p-2.5">
+                        <div class="text-indigo-200 font-semibold">Sec 2: Body</div>
+                        <div class="text-base font-extrabold text-white mt-0.5" id="sec2-score-box">0 / 5</div>
+                    </div>
+                    <div class="bg-white/10 border border-white/15 rounded-xl p-2.5">
+                        <div class="text-amber-200 font-semibold">Sec 3: Día Muertos</div>
+                        <div class="text-base font-extrabold text-amber-300 mt-0.5" id="sec3-score-box">0 / 7</div>
+                    </div>
+                    <div class="bg-white/10 border border-white/15 rounded-xl p-2.5">
+                        <div class="text-sky-200 font-semibold">Sec 4: Oraciones</div>
+                        <div class="text-base font-extrabold text-sky-300 mt-0.5" id="sec4-score-box">0 / 10</div>
+                    </div>
+                    <div class="bg-white/10 border border-white/15 rounded-xl p-2.5">
+                        <div class="text-emerald-200 font-semibold">Sec 5: Me Gusta</div>
+                        <div class="text-base font-extrabold text-emerald-300 mt-0.5" id="sec5-score-box">0 / 5</div>
+                    </div>
+                    <div class="bg-white/10 border border-white/15 rounded-xl p-2.5">
+                        <div class="text-rose-200 font-semibold">Sec 6: Me Duele</div>
+                        <div class="text-base font-extrabold text-rose-300 mt-0.5" id="sec6-score-box">0 / 3</div>
+                    </div>
+                </div>
+
+                <!-- Automatic Google Spreadsheet Sync Status Box -->
+                <div id="sheets-sync-banner" class="max-w-lg mx-auto my-4 bg-slate-900/40 border border-white/20 rounded-xl p-3.5 text-xs flex flex-col sm:flex-row items-center justify-between gap-2">
+                    <div class="flex items-center gap-2 text-left">
+                        <i id="sheets-sync-icon" class="fa-solid fa-spinner fa-spin text-amber-300 text-base"></i>
+                        <div>
+                            <div id="sheets-sync-title" class="font-bold text-white">Syncing results to Teacher's Google Spreadsheet...</div>
+                            <div id="sheets-sync-subtitle" class="text-indigo-200 text-[11px]">Transmitting score, section breakdown, and proctoring log</div>
+                        </div>
+                    </div>
+                    <button
+                        id="manual-resync-btn"
+                        onclick="syncResultsToGoogleSheets(true)"
+                        class="hidden shrink-0 bg-white/15 hover:bg-white/25 text-white font-semibold px-3 py-1.5 rounded-lg border border-white/25 transition cursor-pointer"
+                    >
+                        <i class="fa-solid fa-rotate"></i> Retry Sync
+                    </button>
+                </div>
+
+                <!-- Attempt / Self-Reset Controls -->
+                <div class="mt-5 pt-4 border-t border-white/15 flex flex-col items-center gap-2.5">
+                    <div id="reset-allowance-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-white/15 text-amber-200">
+                        Resets Remaining: 1 of 1
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-center gap-3">
+                        <button
+                            id="student-retake-btn"
+                            onclick="studentSelfReset()"
+                            class="bg-white text-indigo-800 hover:bg-indigo-50 font-bold text-sm px-5 py-2.5 rounded-xl shadow-md transition flex items-center gap-2 cursor-pointer"
+                        >
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <span>Use Single Reset (Attempt 2 of 2)</span>
+                        </button>
+
+                        <button
+                            onclick="openTeacherModal()"
+                            class="bg-indigo-950/60 hover:bg-indigo-950 text-indigo-100 border border-white/20 font-semibold text-xs px-4 py-2.5 rounded-xl transition flex items-center gap-1.5 cursor-pointer"
+                        >
+                            <i class="fa-solid fa-key text-amber-300"></i>
+                            <span>Teacher Override Reset</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ANTI-CHEATING STRIKE WARNING OVERLAY -->
+    <div id="strike-modal" class="hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border-2 border-rose-500 text-center">
+            <div class="w-14 h-14 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-2xl mx-auto mb-3">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-slate-900">Proctoring Violation Detected!</h3>
+            <p class="text-xs text-slate-600 mt-1.5" id="strike-reason-text">
+                You navigated away from the exam window or switched tabs.
+            </p>
+            <div class="my-4 bg-rose-50 border border-rose-200 rounded-xl py-2.5 px-4">
+                <div class="text-xs font-semibold text-rose-700 uppercase">Current Violation Count</div>
+                <div class="text-2xl font-black text-rose-600" id="strike-modal-count">Strike 1 of 3</div>
+                <div class="text-[11px] text-rose-800 mt-0.5">At 3 strikes, your test will automatically terminate and submit as failed.</div>
+            </div>
+            <button
+                onclick="dismissStrikeModal()"
+                class="w-full bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm py-3 rounded-xl shadow transition cursor-pointer"
+            >
+                I Understand — Return to Exam
+            </button>
+        </div>
+    </div>
+
+    <!-- TEACHER OVERRIDE & GOOGLE SHEETS SETUP MODAL -->
+    <div id="teacher-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden my-8">
+            <!-- Modal Header -->
+            <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-amber-400/20 text-amber-300 flex items-center justify-center">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-extrabold">Teacher Portal: Override & Google Sheets Sync</h3>
+                        <p class="text-[11px] text-slate-400">Instructor Key Required • Proctoring Paused While Open</p>
+                    </div>
+                </div>
+                <button onclick="closeTeacherModal()" class="text-slate-400 hover:text-white text-lg p-1 cursor-pointer">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Step 1: Key Authentication -->
+            <div id="teacher-auth-step" class="p-6 space-y-4">
+                <div id="teacher-auth-error" class="hidden bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold p-3 rounded-xl flex items-center gap-2">
+                    <i class="fa-solid fa-circle-xmark"></i>
+                    <span>Invalid Teacher Key. Please verify your instructor code and try again.</span>
+                </div>
+
+                <div>
+                    <label for="teacher-key-input" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
+                        Enter Instructor Access Key
+                    </label>
+                    <input
+                        type="password"
+                        id="teacher-key-input"
+                        placeholder="Enter Teacher Proctor Key..."
+                        autocomplete="off"
+                        spellcheck="false"
+                        oninput="document.getElementById('teacher-auth-error').classList.add('hidden')"
+                        onkeydown="if(event.key==='Enter'){ event.preventDefault(); verifyTeacherKey(); }"
+                        class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                    >
+                </div>
+
+                <div class="flex justify-end gap-2 pt-2">
+                    <button onclick="closeTeacherModal()" class="px-4 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-100 rounded-xl cursor-pointer">
+                        Cancel
+                    </button>
+                    <button onclick="verifyTeacherKey()" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-5 py-2.5 rounded-xl shadow cursor-pointer">
+                        Unlock Teacher Controls
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Unlocked Teacher Tabs (Google Sheets Setup & Student Reset) -->
+            <div id="teacher-unlocked-panel" class="hidden">
+                <!-- Sub-navigation Tabs -->
+                <div class="flex border-b border-slate-200 bg-slate-50 px-6 pt-3 gap-2">
+                    <button
+                        id="tab-btn-sheets"
+                        onclick="switchTeacherTab('sheets')"
+                        class="px-4 py-2 text-xs font-bold rounded-t-xl border-t border-x border-slate-200 bg-white text-indigo-700 -mb-px cursor-pointer"
+                    >
+                        <i class="fa-solid fa-table text-emerald-600 mr-1.5"></i>Google Sheets Auto-Sync
+                    </button>
+                    <button
+                        id="tab-btn-reset"
+                        onclick="switchTeacherTab('reset')"
+                        class="px-4 py-2 text-xs font-bold rounded-t-xl text-slate-500 hover:text-slate-800 cursor-pointer"
+                    >
+                        <i class="fa-solid fa-rotate-left text-amber-600 mr-1.5"></i>Student Reset & Override
+                    </button>
+                    <button
+                        id="tab-btn-log"
+                        onclick="switchTeacherTab('log')"
+                        class="px-4 py-2 text-xs font-bold rounded-t-xl text-slate-500 hover:text-slate-800 cursor-pointer"
+                    >
+                        <i class="fa-solid fa-list-check text-indigo-600 mr-1.5"></i>Recent Results (<span id="teacher-log-count">0</span>)
+                    </button>
+                </div>
+
+                <!-- TAB A: GOOGLE SPREADSHEET INTEGRATION -->
+                <div id="teacher-tab-sheets" class="p-6 space-y-4 max-h-[72vh] overflow-y-auto">
+                    <div id="teacher-sheets-feedback" class="hidden text-xs font-semibold p-3 rounded-xl border"></div>
+
+                    <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5 text-xs text-emerald-950">
+                        <div class="font-bold text-emerald-900 flex items-center gap-1.5">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i> How Automatic Google Sheets Sync Works
+                        </div>
+                        <p class="mt-1 text-emerald-900/90 leading-relaxed">
+                            Paste your <strong>Google Apps Script Web App URL</strong> below and click <strong>Save Endpoint</strong>. Whenever any student completes Question 40 or gets terminated at 3 strikes, a new row is appended to your spreadsheet immediately.
+                        </p>
+                    </div>
+
+                    <div>
+                        <label for="google-script-url-input" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">
+                            Google Apps Script Web App URL (<code class="text-indigo-600">https://script.google.com/macros/s/.../exec</code>)
+                        </label>
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <input
+                                type="url"
+                                id="google-script-url-input"
+                                placeholder="https://script.google.com/macros/s/AKfycb.../exec"
+                                class="flex-1 px-3.5 py-2.5 text-xs border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500 font-mono"
+                            >
+                            <button
+                                onclick="saveGoogleSheetEndpoint()"
+                                class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition shrink-0 cursor-pointer"
+                            >
+                                <i class="fa-solid fa-floppy-disk mr-1"></i> Save Endpoint
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons: Test Connection & Export CSV -->
+                    <div class="flex flex-wrap items-center gap-2 pt-1">
+                        <button
+                            onclick="sendTestRowToGoogleSheets()"
+                            class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5 cursor-pointer"
+                        >
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Test Connection (Send Sample Row)</span>
+                        </button>
+                        <button
+                            onclick="exportResultsToCSV()"
+                            class="bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5 cursor-pointer"
+                        >
+                            <i class="fa-solid fa-file-csv"></i>
+                            <span>Download CSV Gradebook Backup</span>
+                        </button>
+                    </div>
+
+                    <!-- Ready-to-Paste Google Apps Script Code -->
+                    <div class="border border-slate-200 rounded-xl overflow-hidden">
+                        <div class="bg-slate-100 px-3.5 py-2 flex items-center justify-between border-b border-slate-200">
+                            <span class="text-[11px] font-bold text-slate-700">Google Apps Script Receiver Code (Extensions → Apps Script)</span>
+                            <button onclick="copyAppsScriptCode()" class="text-[11px] font-bold text-indigo-600 hover:text-indigo-800 flex items-center gap-1 cursor-pointer">
+                                <i class="fa-regular fa-copy"></i> Copy Code
+                            </button>
+                        </div>
+                        <pre id="apps-script-snippet" class="selectable-code bg-slate-900 text-emerald-300 text-[11px] p-3 overflow-x-auto leading-relaxed font-mono">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var data = JSON.parse(e.postData.contents);
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["Timestamp", "Student Name", "Email", "Attempt", "Score", "Percentage", "Sec 1 (Flags)", "Sec 2 (Body Parts)", "Sec 3 (Día Muertos)", "Sec 4 (Afirm/Neg/Int)", "Sec 5 (Me Gusta)", "Sec 6 (Me Duele)", "Strikes", "Status"]);
+  }
+  sheet.appendRow([
+    data.timestamp || new Date().toLocaleString(),
+    data.studentName,
+    data.studentEmail,
+    data.attempt,
+    data.score + "/40",
+    data.percentage + "%",
+    data.sec1 + "/10",
+    data.sec2 + "/5",
+    data.sec3 + "/7",
+    data.sec4 + "/10",
+    data.sec5 + "/5",
+    data.sec6 + "/3",
+    data.strikes,
+    data.status
+  ]);
+  return ContentService.createTextOutput(JSON.stringify({result: "success"})).setMimeType(ContentService.MimeType.JSON);
+}</pre>
+                    </div>
+                </div>
+
+                <!-- TAB B: STUDENT RESET & OVERRIDE -->
+                <div id="teacher-tab-reset" class="hidden p-6 space-y-4">
+                    <div id="teacher-reset-feedback" class="hidden text-xs font-semibold p-3 rounded-xl border"></div>
+
+                    <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-950 space-y-2">
+                        <div class="font-bold text-amber-900 flex items-center gap-1.5">
+                            <i class="fa-solid fa-user-shield text-amber-600"></i> Active Student Session Override
+                        </div>
+                        <p>
+                            Use these controls to clear proctoring strikes, unlock a terminated exam, or grant a fresh attempt to the currently signed-in student.
+                        </p>
+                        <div class="bg-white/80 rounded-lg p-2.5 border border-amber-200/80 font-mono text-[11px] text-slate-700" id="teacher-current-session-info">
+                            No student currently signed in.
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button
+                            onclick="teacherClearStrikesOnly()"
+                            class="bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold py-3 px-4 rounded-xl shadow-sm transition flex items-center justify-center gap-2 cursor-pointer"
+                        >
+                            <i class="fa-solid fa-eraser"></i>
+                            <span>Clear Strikes & Resume Current Q</span>
+                        </button>
+                        <button
+                            onclick="teacherFullResetStudent()"
+                            class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold py-3 px-4 rounded-xl shadow-sm transition flex items-center justify-center gap-2 cursor-pointer"
+                        >
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <span>Full Reset (Attempt 1, Q1, 0 Strikes)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TAB C: RECENT RESULTS LOG -->
+                <div id="teacher-tab-log" class="hidden p-6 space-y-3 max-h-[70vh] overflow-y-auto">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-slate-700">Local Device Submission History</span>
+                        <button onclick="clearLocalResultsLog()" class="text-[11px] text-rose-600 hover:underline font-semibold cursor-pointer">
+                            Clear Local Log
+                        </button>
+                    </div>
+                    <div id="teacher-results-table-container" class="border border-slate-200 rounded-xl overflow-hidden text-xs"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. VISUAL SVG GENERATORS & GRAPHIC CARD RENDERERS
+        // =========================================================================
+        const FLAG_SVGS = {
+            mexico: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="100" height="180" x="0" fill="#006847"/><rect width="100" height="180" x="100" fill="#ffffff"/><rect width="100" height="180" x="200" fill="#ce1126"/><path d="M122,102 Q150,122 178,102" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round"/><ellipse cx="150" cy="95" rx="14" ry="8" fill="#16a34a"/><circle cx="150" cy="78" r="12" fill="#78350f"/><path d="M135,75 Q150,62 165,75 L158,86 L142,86 Z" fill="#92400e"/><circle cx="156" cy="72" r="3" fill="#facc15"/><path d="M158,72 Q166,78 162,86" fill="none" stroke="#15803d" stroke-width="2.5"/></svg>`,
+            spain: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="300" height="45" y="0" fill="#aa151b"/><rect width="300" height="90" y="45" fill="#f1bf00"/><rect width="300" height="45" y="135" fill="#aa151b"/><g transform="translate(88, 90)"><rect x="-3" y="-26" width="5" height="52" fill="#cbd5e1"/><rect x="27" y="-26" width="5" height="52" fill="#cbd5e1"/><rect x="3" y="-16" width="23" height="30" rx="4" fill="#dc2626" stroke="#b45309" stroke-width="2"/><rect x="14.5" y="-16" width="11.5" height="15" fill="#f8fafc"/><rect x="3" y="-1" width="11.5" height="15" fill="#facc15"/><path d="M4,-19 L14.5,-26 L25,-19 Z" fill="#d97706"/></g></svg>`,
+            argentina: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="300" height="60" y="0" fill="#74acdf"/><rect width="300" height="60" y="60" fill="#ffffff"/><rect width="300" height="60" y="120" fill="#74acdf"/><g transform="translate(150, 90)"><circle r="16" fill="#f6b40e" stroke="#b45309" stroke-width="1.5"/><g stroke="#f6b40e" stroke-width="2.2"><line y1="-25" y2="25"/><line x1="-25" x2="25"/><line x1="-18" y1="-18" x2="18" y2="18"/><line x1="18" y1="-18" x2="-18" y2="18"/></g><circle r="12" fill="#f6b40e"/><circle cx="-4" cy="-3" r="1.5" fill="#78350f"/><circle cx="4" cy="-3" r="1.5" fill="#78350f"/><path d="M-4,4 Q0,7 4,4" fill="none" stroke="#78350f" stroke-width="1.5"/></g></svg>`,
+            colombia: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="300" height="90" y="0" fill="#fcd116"/><rect width="300" height="45" y="90" fill="#003893"/><rect width="300" height="45" y="135" fill="#ce1126"/></svg>`,
+            peru: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="100" height="180" x="0" fill="#d91023"/><rect width="100" height="180" x="100" fill="#ffffff"/><rect width="100" height="180" x="200" fill="#d91023"/></svg>`,
+            chile: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="300" height="90" y="0" fill="#ffffff"/><rect width="300" height="90" y="90" fill="#d52b1e"/><rect width="90" height="90" x="0" y="0" fill="#0039a6"/><polygon points="45,22 51,39 69,39 55,49 60,66 45,56 30,66 35,49 21,39 39,39" fill="#ffffff"/></svg>`,
+            venezuela: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="300" height="60" y="0" fill="#ffcc00"/><rect width="300" height="60" y="60" fill="#00247d"/><rect width="300" height="60" y="120" fill="#cf142b"/><g fill="#ffffff"><circle cx="104" cy="103" r="3.5"/><circle cx="114" cy="91" r="3.5"/><circle cx="127" cy="82" r="3.5"/><circle cx="142" cy="77" r="3.5"/><circle cx="158" cy="77" r="3.5"/><circle cx="173" cy="82" r="3.5"/><circle cx="186" cy="91" r="3.5"/><circle cx="196" cy="103" r="3.5"/></g></svg>`,
+            ecuador: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="300" height="90" y="0" fill="#ffdd00"/><rect width="300" height="45" y="90" fill="#034ea2"/><rect width="300" height="45" y="135" fill="#ed1c24"/><g transform="translate(150, 90)"><path d="M-28,-22 Q0,-34 28,-22 Q12,-14 0,-18 Q-12,-14 -28,-22 Z" fill="#451a03"/><ellipse cx="0" cy="4" rx="16" ry="20" fill="#bae6fd" stroke="#ca8a04" stroke-width="3"/><path d="M-12,14 L0,-6 L12,14 Z" fill="#e2e8f0"/><path d="M-14,16 Q0,24 14,16" fill="none" stroke="#15803d" stroke-width="3"/></g></svg>`,
+            guatemala: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="100" height="180" x="0" fill="#4997d0"/><rect width="100" height="180" x="100" fill="#ffffff"/><rect width="100" height="180" x="200" fill="#4997d0"/><g transform="translate(150, 90)"><circle r="18" fill="none" stroke="#16a34a" stroke-width="4" stroke-dasharray="45 12"/><rect x="-11" y="-10" width="22" height="20" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/><path d="M-6,-20 Q0,-28 6,-20 L0,-12 Z" fill="#059669"/></g></svg>`,
+            cuba: `<svg viewBox="0 0 300 180" class="w-full h-full"><rect width="300" height="36" y="0" fill="#002a8f"/><rect width="300" height="36" y="36" fill="#ffffff"/><rect width="300" height="36" y="72" fill="#002a8f"/><rect width="300" height="36" y="108" fill="#ffffff"/><rect width="300" height="36" y="144" fill="#002a8f"/><polygon points="0,0 135,90 0,180" fill="#cf142b"/><polygon points="46,68 51,83 67,83 54,92 59,107 46,98 33,107 38,92 25,83 41,83" fill="#ffffff"/></svg>`
+        };
+
+        function renderBodyDiagramSVG(activePartId) {
+            const targets = {
+                1: { x: 210, y: 46, labelX: 78, labelY: 46, title: "1" },
+                2: { x: 199, y: 56, labelX: 78, labelY: 96, title: "2" },
+                3: { x: 122, y: 188, labelX: 62, labelY: 188, title: "3" },
+                4: { x: 272, y: 138, labelX: 350, labelY: 138, title: "4" },
+                5: { x: 186, y: 294, labelX: 350, labelY: 294, title: "5" }
+            };
+
+            const callouts = Object.entries(targets)
+                .map(([idStr, t]) => {
+                    const id = Number(idStr);
+                    const isActive = id === activePartId;
+                    const strokeColor = isActive ? "#e11d48" : "#64748b";
+                    const badgeFill = isActive ? "#e11d48" : "#334155";
+                    return `
+                        <line x1="${t.x}" y1="${t.y}" x2="${t.labelX}" y2="${t.labelY}" stroke="${strokeColor}" stroke-width="${isActive ? 3 : 1.75}" stroke-dasharray="${isActive ? "" : "4 3"}"/>
+                        ${
+                            isActive
+                                ? `<circle cx="${t.x}" cy="${t.y}" r="13" fill="none" stroke="#e11d48" stroke-width="3" class="anatomy-pulse-ring"/>
+                                   <circle cx="${t.x}" cy="${t.y}" r="6" fill="#e11d48"/>`
+                                : `<circle cx="${t.x}" cy="${t.y}" r="4" fill="#64748b"/>`
+                        }
+                        <g transform="translate(${t.labelX}, ${t.labelY})">
+                            <rect x="-24" y="-14" width="48" height="28" rx="8" fill="${badgeFill}" stroke="#ffffff" stroke-width="2"/>
+                            <text x="0" y="5" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" font-family="Inter, sans-serif">#${t.title}</text>
+                        </g>
+                    `;
+                })
+                .join("");
+
+            return `
+                <svg viewBox="0 0 420 325" class="w-full h-full">
+                    <defs>
+                        <linearGradient id="bgGrid" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#f8fafc"/>
+                            <stop offset="100%" stop-color="#eef2ff"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="420" height="325" fill="url(#bgGrid)"/>
+                    <circle cx="210" cy="56" r="28" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/>
+                    <path d="M182,52 Q186,24 210,24 Q234,24 238,52 Q226,38 210,38 Q194,38 182,52 Z" fill="#451a03"/>
+                    <circle cx="199" cy="56" r="3.5" fill="#1e293b"/>
+                    <circle cx="221" cy="56" r="3.5" fill="#1e293b"/>
+                    <path d="M202,68 Q210,75 218,68" fill="none" stroke="#92400e" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="201" y="83" width="18" height="14" fill="#fde68a"/>
+                    <path d="M174,97 L246,97 L238,195 L182,195 Z" rx="12" fill="#6366f1" stroke="#3730a3" stroke-width="2.5"/>
+                    <path d="M174,102 L128,178" stroke="#fde68a" stroke-width="16" stroke-linecap="round"/>
+                    <circle cx="122" cy="188" r="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                    <path d="M246,102 L292,178" stroke="#fde68a" stroke-width="16" stroke-linecap="round"/>
+                    <circle cx="298" cy="188" r="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+                    <path d="M194,195 L188,284" stroke="#1e293b" stroke-width="18" stroke-linecap="round"/>
+                    <path d="M226,195 L232,284" stroke="#1e293b" stroke-width="18" stroke-linecap="round"/>
+                    <ellipse cx="182" cy="294" rx="16" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+                    <ellipse cx="238" cy="294" rx="16" ry="8" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+                    ${callouts}
+                </svg>
+            `;
+        }
+
+        function renderDiaMuertosSVG(key) {
+            const scenes = {
+                calavera: `
+                    <svg viewBox="0 0 420 270" class="w-full h-full">
+                        <rect width="420" height="270" fill="#3b0764"/>
+                        <circle cx="210" cy="135" r="110" fill="#581c87" opacity="0.6"/>
+                        <path d="M150,115 C150,65 270,65 270,115 C270,145 252,162 246,174 L246,204 C246,214 174,214 174,204 L174,174 C168,162 150,145 150,115 Z" fill="#fffbeb" stroke="#f59e0b" stroke-width="4"/>
+                        <circle cx="184" cy="122" r="22" fill="#f97316"/>
+                        <circle cx="184" cy="122" r="14" fill="#1e1b4b"/>
+                        <circle cx="236" cy="122" r="22" fill="#f97316"/>
+                        <circle cx="236" cy="122" r="14" fill="#1e1b4b"/>
+                        <path d="M210,140 L201,156 L219,156 Z" fill="#ec4899"/>
+                        <circle cx="210" cy="86" r="11" fill="#ec4899"/>
+                        <circle cx="210" cy="86" r="5" fill="#facc15"/>
+                        <path d="M168,94 Q182,82 192,94" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M228,94 Q238,82 252,94" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+                        <rect x="184" y="176" width="52" height="18" rx="6" fill="#ffffff" stroke="#78350f" stroke-width="2"/>
+                        <line x1="197" y1="176" x2="197" y2="194" stroke="#78350f" stroke-width="2"/>
+                        <line x1="210" y1="176" x2="210" y2="194" stroke="#78350f" stroke-width="2"/>
+                        <line x1="223" y1="176" x2="223" y2="194" stroke="#78350f" stroke-width="2"/>
+                    </svg>`,
+                ofrenda: `
+                    <svg viewBox="0 0 420 270" class="w-full h-full">
+                        <rect width="420" height="270" fill="#1e1b4b"/>
+                        <polygon points="30,15 80,15 55,48" fill="#ec4899"/>
+                        <polygon points="90,15 140,15 115,48" fill="#f59e0b"/>
+                        <polygon points="150,15 200,15 175,48" fill="#06b6d4"/>
+                        <polygon points="220,15 270,15 245,48" fill="#10b981"/>
+                        <polygon points="280,15 330,15 305,48" fill="#a855f7"/>
+                        <polygon points="340,15 390,15 365,48" fill="#f97316"/>
+                        <rect x="130" y="95" width="160" height="45" fill="#7c2d12" stroke="#fbbf24" stroke-width="2"/>
+                        <rect x="95" y="140" width="230" height="50" fill="#9a3412" stroke="#fbbf24" stroke-width="2"/>
+                        <rect x="60" y="190" width="300" height="65" fill="#b45309" stroke="#fbbf24" stroke-width="2"/>
+                        <rect x="190" y="54" width="40" height="42" rx="4" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+                        <circle cx="210" cy="70" r="7" fill="#78350f"/>
+                        <path d="M198,88 Q210,78 222,88" fill="none" stroke="#78350f" stroke-width="3"/>
+                        <rect x="115" y="114" width="12" height="26" fill="#fef3c7"/>
+                        <ellipse cx="121" cy="108" rx="4" ry="7" fill="#f97316"/>
+                        <rect x="293" y="114" width="12" height="26" fill="#fef3c7"/>
+                        <ellipse cx="299" cy="108" rx="4" ry="7" fill="#f97316"/>
+                        <circle cx="155" cy="178" r="10" fill="#f97316"/>
+                        <circle cx="210" cy="178" r="11" fill="#fbbf24"/>
+                        <circle cx="265" cy="178" r="10" fill="#f97316"/>
+                    </svg>`,
+                cempasuchil: `
+                    <svg viewBox="0 0 420 270" class="w-full h-full">
+                        <rect width="420" height="270" fill="#fef3c7"/>
+                        <path d="M145,250 Q150,180 155,145" stroke="#15803d" stroke-width="7" fill="none"/>
+                        <path d="M275,250 Q270,180 265,145" stroke="#15803d" stroke-width="7" fill="none"/>
+                        <path d="M210,255 L210,125" stroke="#166534" stroke-width="8" fill="none"/>
+                        <ellipse cx="188" cy="205" rx="22" ry="9" transform="rotate(-25 188 205)" fill="#16a34a"/>
+                        <ellipse cx="232" cy="195" rx="22" ry="9" transform="rotate(25 232 195)" fill="#16a34a"/>
+                        <circle cx="155" cy="140" r="38" fill="#ea580c"/>
+                        <circle cx="155" cy="140" r="27" fill="#f97316"/>
+                        <circle cx="155" cy="140" r="16" fill="#fbbf24"/>
+                        <circle cx="265" cy="140" r="38" fill="#ea580c"/>
+                        <circle cx="265" cy="140" r="27" fill="#f97316"/>
+                        <circle cx="265" cy="140" r="16" fill="#fbbf24"/>
+                        <circle cx="210" cy="108" r="48" fill="#c2410c"/>
+                        <circle cx="210" cy="108" r="37" fill="#f97316"/>
+                        <circle cx="210" cy="108" r="25" fill="#f59e0b"/>
+                        <circle cx="210" cy="108" r="13" fill="#fde047"/>
+                    </svg>`,
+                pan_de_muerto: `
+                    <svg viewBox="0 0 420 270" class="w-full h-full">
+                        <rect width="420" height="270" fill="#fff7ed"/>
+                        <ellipse cx="210" cy="202" rx="145" ry="34" fill="#e0e7ff" stroke="#6366f1" stroke-width="3"/>
+                        <path d="M105,190 C105,105 315,105 315,190 Z" fill="#d97706" stroke="#92400e" stroke-width="3"/>
+                        <path d="M135,148 Q210,122 285,148" fill="none" stroke="#f59e0b" stroke-width="12" stroke-linecap="round"/>
+                        <path d="M165,122 Q210,165 255,122" fill="none" stroke="#fbbf24" stroke-width="11" stroke-linecap="round"/>
+                        <circle cx="210" cy="122" r="15" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+                        <g fill="#ffffff">
+                            <circle cx="165" cy="158" r="2.5"/><circle cx="185" cy="145" r="2.5"/><circle cx="235" cy="146" r="2.5"/>
+                            <circle cx="255" cy="162" r="2.5"/><circle cx="210" cy="168" r="2.5"/><circle cx="192" cy="175" r="2.5"/>
+                        </g>
+                    </svg>`,
+                papel_picado: `
+                    <svg viewBox="0 0 420 270" class="w-full h-full">
+                        <rect width="420" height="270" fill="#fdf4ff"/>
+                        <path d="M10,36 Q210,64 410,36" fill="none" stroke="#475569" stroke-width="3"/>
+                        <g transform="translate(32, 42)">
+                            <rect width="105" height="145" fill="#ec4899"/>
+                            <circle cx="52" cy="68" r="28" fill="#fdf4ff"/>
+                            <circle cx="52" cy="68" r="16" fill="#ec4899"/>
+                            <polygon points="0,145 17,130 35,145 52,130 70,145 87,130 105,145" fill="#fdf4ff"/>
+                        </g>
+                        <g transform="translate(157, 48)">
+                            <rect width="105" height="145" fill="#f97316"/>
+                            <polygon points="52,32 82,72 52,112 22,72" fill="#fdf4ff"/>
+                            <circle cx="52" cy="72" r="14" fill="#f97316"/>
+                            <polygon points="0,145 17,130 35,145 52,130 70,145 87,130 105,145" fill="#fdf4ff"/>
+                        </g>
+                        <g transform="translate(282, 42)">
+                            <rect width="105" height="145" fill="#06b6d4"/>
+                            <circle cx="52" cy="68" r="28" fill="#fdf4ff"/>
+                            <polygon points="52,48 68,68 52,88 36,68" fill="#06b6d4"/>
+                            <polygon points="0,145 17,130 35,145 52,130 70,145 87,130 105,145" fill="#fdf4ff"/>
+                        </g>
+                    </svg>`,
+                catrina: `
+                    <svg viewBox="0 0 420 270" class="w-full h-full">
+                        <rect width="420" height="270" fill="#1e1b4b"/>
+                        <ellipse cx="210" cy="86" rx="115" ry="26" fill="#7e22ce" stroke="#facc15" stroke-width="3"/>
+                        <path d="M155,82 Q210,36 265,82" fill="#9333ea"/>
+                        <path d="M130,72 Q155,22 205,45" fill="none" stroke="#ec4899" stroke-width="10" stroke-linecap="round"/>
+                        <path d="M290,72 Q265,22 215,45" fill="none" stroke="#f97316" stroke-width="10" stroke-linecap="round"/>
+                        <circle cx="175" cy="74" r="12" fill="#facc15"/>
+                        <circle cx="245" cy="74" r="12" fill="#ec4899"/>
+                        <path d="M174,104 C174,80 246,80 246,104 C246,134 232,148 228,162 L192,162 C188,148 174,134 174,104 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+                        <circle cx="195" cy="116" r="11" fill="#1e1b4b" stroke="#ec4899" stroke-width="3"/>
+                        <circle cx="225" cy="116" r="11" fill="#1e1b4b" stroke="#ec4899" stroke-width="3"/>
+                        <path d="M210,128 L205,138 L215,138 Z" fill="#1e1b4b"/>
+                        <path d="M194,148 Q210,156 226,148" fill="none" stroke="#1e1b4b" stroke-width="2.5"/>
+                        <path d="M145,250 Q210,175 275,250 Z" fill="#be185d" stroke="#facc15" stroke-width="3"/>
+                    </svg>`,
+                velas_y_fechas: `
+                    <svg viewBox="0 0 420 270" class="w-full h-full">
+                        <rect width="420" height="270" fill="#0f172a"/>
+                        <rect x="135" y="34" width="150" height="122" rx="14" fill="#ffffff" stroke="#f59e0b" stroke-width="3"/>
+                        <rect x="135" y="34" width="150" height="36" rx="12" fill="#dc2626"/>
+                        <text x="210" y="57" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800" font-family="Inter, sans-serif">NOVIEMBRE</text>
+                        <text x="210" y="108" text-anchor="middle" fill="#1e293b" font-size="34" font-weight="900" font-family="Inter, sans-serif">1 y 2</text>
+                        <text x="210" y="136" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700" font-family="Inter, sans-serif">DÍA DE LOS MUERTOS</text>
+                        <rect x="72" y="155" width="32" height="82" rx="6" fill="#fef3c7"/>
+                        <ellipse cx="88" cy="140" rx="9" ry="15" fill="#f97316"/>
+                        <ellipse cx="88" cy="143" rx="4" ry="8" fill="#fde047"/>
+                        <rect x="316" y="155" width="32" height="82" rx="6" fill="#fef3c7"/>
+                        <ellipse cx="332" cy="140" rx="9" ry="15" fill="#f97316"/>
+                        <ellipse cx="332" cy="143" rx="4" ry="8" fill="#fde047"/>
+                    </svg>`
+            };
+            return scenes[key] || scenes.calavera;
+        }
+
+        function renderSentenceVisualCard(card) {
+            return `
+                <div class="my-4 rounded-2xl border-2 border-indigo-200 bg-gradient-to-br from-slate-50 via-white to-indigo-50/70 p-4 sm:p-5 shadow-xs">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-indigo-700 bg-indigo-100/80 px-2.5 py-1 rounded-lg">
+                            <i class="fa-solid ${card.icon}"></i>
+                            <span>${card.badgeLabel}</span>
+                        </span>
+                        <span class="text-[11px] font-bold text-slate-600 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                            ${card.hintTag}
+                        </span>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-xl p-4 text-center shadow-2xs">
+                        <div class="text-base sm:text-xl font-extrabold text-slate-900 leading-relaxed">
+                            ${card.displayHTML}
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2">${card.subNote}</p>
+                    </div>
+                    <div class="mt-2.5 flex items-center justify-between text-[11px] font-semibold text-indigo-700">
+                        <span><i class="fa-solid fa-wave-square mr-1"></i>${card.intonationLabel}</span>
+                        <span>Section 4 Visual Cue</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderGustaVisualCard(card) {
+            const isLike = card.sentiment === "like";
+            const borderClass = isLike ? "border-emerald-200 from-emerald-50/60 via-white to-teal-50/50" : "border-rose-200 from-rose-50/60 via-white to-amber-50/40";
+            const badgeClass = isLike ? "bg-emerald-100 text-emerald-800" : "bg-rose-100 text-rose-800";
+            const thumbIcon = isLike ? "fa-thumbs-up" : "fa-thumbs-down";
+            const thumbLabel = isLike ? "Preferencia Positiva (Like)" : "Preferencia Negativa (Dislike)";
+
+            return `
+                <div class="my-4 rounded-2xl border-2 ${borderClass} bg-gradient-to-br p-4 sm:p-5 shadow-xs">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider ${badgeClass} px-3 py-1 rounded-lg">
+                            <i class="fa-solid ${thumbIcon}"></i>
+                            <span>${thumbLabel}</span>
+                        </span>
+                        <span class="text-[11px] font-bold text-slate-700 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                            ${card.grammarTag}
+                        </span>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row items-center gap-4 shadow-2xs">
+                        <div class="w-12 h-12 rounded-2xl ${isLike ? "bg-emerald-600" : "bg-rose-600"} text-white flex items-center justify-center text-xl shrink-0 shadow-xs">
+                            <i class="fa-solid ${card.subjectIcon}"></i>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <div class="text-base sm:text-xl font-extrabold text-slate-900 leading-relaxed">
+                                ${card.sentenceHTML}
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1">${card.englishCue}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderDueleVisualCard(card) {
+            const isPlural = card.numberType === "plural";
+            const badgeClass = isPlural ? "bg-purple-100 text-purple-800" : "bg-rose-100 text-rose-800";
+            const numberLabel = isPlural ? "Sustantivo Plural (2+ partes)" : "Sustantivo Singular (1 parte)";
+
+            return `
+                <div class="my-4 rounded-2xl border-2 border-rose-200 bg-gradient-to-br from-rose-50/70 via-white to-amber-50/40 p-4 sm:p-5 shadow-xs">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider ${badgeClass} px-3 py-1 rounded-lg">
+                            <i class="fa-solid fa-kit-medical"></i>
+                            <span>${numberLabel}</span>
+                        </span>
+                        <span class="text-[11px] font-bold text-slate-700 bg-white border border-slate-200 px-2.5 py-1 rounded-full">
+                            ${card.grammarTag}
+                        </span>
+                    </div>
+                    <div class="bg-white border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row items-center gap-4 shadow-2xs">
+                        <div class="w-12 h-12 rounded-2xl bg-rose-600 text-white flex items-center justify-center text-xl shrink-0 shadow-xs">
+                            <i class="fa-solid ${card.bodyIcon}"></i>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <div class="text-base sm:text-xl font-extrabold text-slate-900 leading-relaxed">
+                                ${card.sentenceHTML}
+                            </div>
+                            <p class="text-xs text-slate-500 mt-1">${card.englishCue}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // =========================================================================
+        // 2. 40-QUESTION CURRICULUM DATA (6 Sections)
+        // =========================================================================
+        const QUESTIONS = [
+            // --- SECTION 1: BANDERAS Y PAÍSES HISPANOHABLANTES (Q1 - Q10) ---
+            {
+                id: 1,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Observe the flag visual and listen to the Spanish audio. Which country does this flag represent?",
+                audioText: "La bandera de México. Tiene franjas verde, blanca y roja con un águila.",
+                flagKey: "mexico",
+                options: [
+                    { text: "México" },
+                    { text: "Italia" },
+                    { text: "Perú" },
+                    { text: "Bolivia" }
+                ],
+                correctIndex: 0,
+                explanation: "México has vertical green, white, and red stripes with the national coat of arms (an eagle perched on a cactus) in the center."
+            },
+            {
+                id: 2,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Observe the flag visual and listen to the Spanish audio. Which European Spanish-speaking country is this?",
+                audioText: "La bandera de España. Es roja y amarilla con el escudo nacional.",
+                flagKey: "spain",
+                options: [
+                    { text: "Colombia" },
+                    { text: "España" },
+                    { text: "Venezuela" },
+                    { text: "Ecuador" }
+                ],
+                correctIndex: 1,
+                explanation: "España (Spain) features horizontal red-yellow-red bands with the royal coat of arms on the yellow stripe."
+            },
+            {
+                id: 3,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Look at the light blue and white stripes with the golden sun. Listen and identify the country.",
+                audioText: "La bandera de Argentina. Tiene el Sol de Mayo en el centro.",
+                flagKey: "argentina",
+                options: [
+                    { text: "Uruguay" },
+                    { text: "Honduras" },
+                    { text: "Argentina" },
+                    { text: "Nicaragua" }
+                ],
+                correctIndex: 2,
+                explanation: "Argentina has three horizontal bands (light blue, white, light blue) with the golden Sol de Mayo in the middle."
+            },
+            {
+                id: 4,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Examine the wide yellow band on top followed by blue and red stripes. Listen and select the country.",
+                audioText: "La bandera de Colombia. Amarillo, azul y rojo sin escudo.",
+                flagKey: "colombia",
+                options: [
+                    { text: "Ecuador" },
+                    { text: "Venezuela" },
+                    { text: "Bolivia" },
+                    { text: "Colombia" }
+                ],
+                correctIndex: 3,
+                explanation: "Colombia's flag has a double-width yellow band on top and equal blue and red bands on the bottom, with no emblem or stars."
+            },
+            {
+                id: 5,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Look at the three vertical red-white-red bands. Listen to the Spanish audio and select the country.",
+                audioText: "La bandera de Perú. Tiene tres franjas verticales: roja, blanca y roja.",
+                flagKey: "peru",
+                options: [
+                    { text: "Perú" },
+                    { text: "Canadá" },
+                    { text: "Chile" },
+                    { text: "Paraguay" }
+                ],
+                correctIndex: 0,
+                explanation: "Perú features three equal vertical bands of red, white, and red."
+            },
+            {
+                id: 6,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Observe the single white star inside a blue square with white and red stripes. Identify the country.",
+                audioText: "La bandera de Chile. Tiene una estrella blanca en un cuadro azul.",
+                flagKey: "chile",
+                options: [
+                    { text: "Cuba" },
+                    { text: "Puerto Rico" },
+                    { text: "Chile" },
+                    { text: "Panamá" }
+                ],
+                correctIndex: 2,
+                explanation: "Chile ('La Estrella Solitaria') features a single white five-pointed star on a blue canton, a white top stripe, and a red bottom stripe."
+            },
+            {
+                id: 7,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Look at the arc of eight white stars across the central blue band. Listen and select the country.",
+                audioText: "La bandera de Venezuela. Tiene ocho estrellas blancas en la franja azul.",
+                flagKey: "venezuela",
+                options: [
+                    { text: "Colombia" },
+                    { text: "Venezuela" },
+                    { text: "Ecuador" },
+                    { text: "Honduras" }
+                ],
+                correctIndex: 1,
+                explanation: "Venezuela features equal horizontal yellow, blue, and red stripes with an arc of eight white stars in the center."
+            },
+            {
+                id: 8,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Notice the wide yellow stripe and detailed condor coat of arms in the center. Identify this country.",
+                audioText: "La bandera de Ecuador. Tiene un cóndor en el escudo nacional.",
+                flagKey: "ecuador",
+                options: [
+                    { text: "Colombia" },
+                    { text: "Venezuela" },
+                    { text: "España" },
+                    { text: "Ecuador" }
+                ],
+                correctIndex: 3,
+                explanation: "Ecuador shares the yellow-blue-red tricolor with Colombia, distinguished by its central coat of arms topped by an Andean condor."
+            },
+            {
+                id: 9,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Observe the vertical sky-blue and white stripes with the quetzal crest. Listen and choose the country.",
+                audioText: "La bandera de Guatemala. Tiene franjas verticales azul celeste y blanco.",
+                flagKey: "guatemala",
+                options: [
+                    { text: "Guatemala" },
+                    { text: "El Salvador" },
+                    { text: "Honduras" },
+                    { text: "Argentina" }
+                ],
+                correctIndex: 0,
+                explanation: "Guatemala is unique among Central American flags for having vertical sky-blue and white stripes."
+            },
+            {
+                id: 10,
+                section: 1,
+                sectionName: "Section 1: Banderas y Países Hispanohablantes",
+                prompt: "Look at the three blue stripes, two white stripes, and red triangle with a white star. Identify the country.",
+                audioText: "La bandera de Cuba. Tiene un triángulo rojo y tres franjas azules.",
+                flagKey: "cuba",
+                options: [
+                    { text: "Puerto Rico" },
+                    { text: "República Dominicana" },
+                    { text: "Cuba" },
+                    { text: "Chile" }
+                ],
+                correctIndex: 2,
+                explanation: "Cuba has blue and white stripes with a red equilateral triangle on the hoist (opposite color scheme of Puerto Rico)."
+            },
+
+            // --- SECTION 2: PARTES DEL CUERPO / BODY PARTS VISUAL LABELING & AUDIO (Q11 - Q15) ---
+            {
+                id: 11,
+                section: 2,
+                sectionName: "Section 2: Partes del Cuerpo (Body Parts Labeling & Audio)",
+                prompt: "Look at label #1 highlighted on the diagram and listen to the Spanish audio. Which body part is this?",
+                audioText: "Señala esta parte del cuerpo: la cabeza.",
+                bodyPartId: 1,
+                options: [
+                    { text: "La cabeza (The head)" },
+                    { text: "El brazo (The arm)" },
+                    { text: "La pierna (The leg)" },
+                    { text: "La mano (The hand)" }
+                ],
+                correctIndex: 0,
+                explanation: "Label #1 points to la cabeza (the head)."
+            },
+            {
+                id: 12,
+                section: 2,
+                sectionName: "Section 2: Partes del Cuerpo (Body Parts Labeling & Audio)",
+                prompt: "Look at label #2 highlighted on the face and listen to the Spanish audio. Which body part is indicated?",
+                audioText: "Usamos esta parte del cuerpo para ver: el ojo.",
+                bodyPartId: 2,
+                options: [
+                    { text: "La boca (The mouth)" },
+                    { text: "El ojo (The eye)" },
+                    { text: "La nariz (The nose)" },
+                    { text: "La oreja (The ear)" }
+                ],
+                correctIndex: 1,
+                explanation: "Label #2 points to el ojo (the eye), which we use to see (para ver)."
+            },
+            {
+                id: 13,
+                section: 2,
+                sectionName: "Section 2: Partes del Cuerpo (Body Parts Labeling & Audio)",
+                prompt: "Look at label #3 highlighted on the diagram and listen to the Spanish audio. Identify this body part.",
+                audioText: "Tengo cinco dedos en cada mano: la mano.",
+                bodyPartId: 3,
+                options: [
+                    { text: "El pie (The foot)" },
+                    { text: "La cabeza (The head)" },
+                    { text: "La mano (The hand)" },
+                    { text: "El hombro (The shoulder)" }
+                ],
+                correctIndex: 2,
+                explanation: "Label #3 points to la mano (the hand), which has five fingers (cinco dedos)."
+            },
+            {
+                id: 14,
+                section: 2,
+                sectionName: "Section 2: Partes del Cuerpo (Body Parts Labeling & Audio)",
+                prompt: "Look at label #4 highlighted on the diagram and listen to the Spanish audio. Which body part is this?",
+                audioText: "Esta parte conecta el hombro con la mano: el brazo.",
+                bodyPartId: 4,
+                options: [
+                    { text: "La pierna (The leg)" },
+                    { text: "La boca (The mouth)" },
+                    { text: "El ojo (The eye)" },
+                    { text: "El brazo (The arm)" }
+                ],
+                correctIndex: 3,
+                explanation: "Label #4 points to el brazo (the arm), connecting the shoulder (el hombro) to the hand (la mano)."
+            },
+            {
+                id: 15,
+                section: 2,
+                sectionName: "Section 2: Partes del Cuerpo (Body Parts Labeling & Audio)",
+                prompt: "Look at label #5 highlighted on the diagram and listen to the Spanish audio. Which body part is this?",
+                audioText: "Usamos los zapatos en esta parte del cuerpo: el pie.",
+                bodyPartId: 5,
+                options: [
+                    { text: "El pie (The foot)" },
+                    { text: "La mano (The hand)" },
+                    { text: "La cabeza (The head)" },
+                    { text: "El brazo (The arm)" }
+                ],
+                correctIndex: 0,
+                explanation: "Label #5 points to el pie (the foot), where we wear shoes (los zapatos)."
+            },
+
+            // --- SECTION 3: DÍA DE LOS MUERTOS — CULTURAL SYMBOLS & VISUALS (Q16 - Q22) ---
+            {
+                id: 16,
+                section: 3,
+                sectionName: "Section 3: Día de los Muertos (Traditions, Symbols & Visuals)",
+                prompt: "Look at the picture and listen to the Spanish audio. What traditional Día de los Muertos symbol is shown?",
+                audioText: "Es un cráneo decorado con flores y colores brillantes para celebrar a los antepasados.",
+                diaMuertosKey: "calavera",
+                options: [
+                    { text: "La calavera de azúcar" },
+                    { text: "La piñata" },
+                    { text: "El árbol de Navidad" },
+                    { text: "La calabaza de Halloween" }
+                ],
+                correctIndex: 0,
+                explanation: "La calavera de azúcar (sugar skull) is decorated with bright colors and flowers to honor loved ones who have passed away."
+            },
+            {
+                id: 17,
+                section: 3,
+                sectionName: "Section 3: Día de los Muertos (Traditions, Symbols & Visuals)",
+                prompt: "Examine the picture and listen to the Spanish description. What is this traditional home altar called?",
+                audioText: "Es un altar especial en casa con fotos, velas y comida favorita para recordar a la familia.",
+                diaMuertosKey: "ofrenda",
+                options: [
+                    { text: "La posada" },
+                    { text: "La ofrenda" },
+                    { text: "La corrida" },
+                    { text: "La siesta" }
+                ],
+                correctIndex: 1,
+                explanation: "La ofrenda is the multi-tiered altar built in homes with family photographs, candles, marigolds, and favorite foods."
+            },
+            {
+                id: 18,
+                section: 3,
+                sectionName: "Section 3: Día de los Muertos (Traditions, Symbols & Visuals)",
+                prompt: "Look at the bright orange-gold blossoms in the picture and listen to the audio. Which flower is this?",
+                audioText: "Es la flor naranja brillante cuyo aroma guía a los espíritus hacia el altar.",
+                diaMuertosKey: "cempasuchil",
+                options: [
+                    { text: "La rosa blanca" },
+                    { text: "El girasol" },
+                    { text: "La flor de cempasúchil" },
+                    { text: "El tulipán" }
+                ],
+                correctIndex: 2,
+                explanation: "La flor de cempasúchil (Mexican marigold) is known as the flower of the dead; its vibrant color and scent guide spirits to the altar."
+            },
+            {
+                id: 19,
+                section: 3,
+                sectionName: "Section 3: Día de los Muertos (Traditions, Symbols & Visuals)",
+                prompt: "Inspect the picture and listen to the Spanish audio clue. What traditional sweet bread is shown?",
+                audioText: "Es un pan dulce tradicional redondo decorado con formas de huesos y azúcar.",
+                diaMuertosKey: "pan_de_muerto",
+                options: [
+                    { text: "La paella" },
+                    { text: "El gazpacho" },
+                    { text: "Los churros con chocolate" },
+                    { text: "El pan de muerto" }
+                ],
+                correctIndex: 3,
+                explanation: "El pan de muerto is a sweet round bread baked for the holiday, topped with bone-shaped dough strips (canillas) and sugar."
+            },
+            {
+                id: 20,
+                section: 3,
+                sectionName: "Section 3: Día de los Muertos (Traditions, Symbols & Visuals)",
+                prompt: "Look at the colorful perforated banners in the picture and listen to the audio. What decoration is pictured?",
+                audioText: "Son banderines de papel de colores con diseños recortados que representan el elemento del viento.",
+                diaMuertosKey: "papel_picado",
+                options: [
+                    { text: "El papel picado" },
+                    { text: "Las luces de neón" },
+                    { text: "Los globos metálicos" },
+                    { text: "Las guirnaldas de pino" }
+                ],
+                correctIndex: 0,
+                explanation: "El papel picado consists of colorful tissue paper banners with intricate cut-out designs representing the wind element on an ofrenda."
+            },
+            {
+                id: 21,
+                section: 3,
+                sectionName: "Section 3: Día de los Muertos (Traditions, Symbols & Visuals)",
+                prompt: "Observe the elegant skeletal figure with the feathered hat in the picture and listen to the audio. Who is this iconic figure?",
+                audioText: "Es una figura elegante de esqueleto con un sombrero grande con plumas, creada originalmente por José Guadalupe Posada.",
+                diaMuertosKey: "catrina",
+                options: [
+                    { text: "Don Quijote" },
+                    { text: "La Catrina" },
+                    { text: "El Zorro" },
+                    { text: "La Llorona" }
+                ],
+                correctIndex: 1,
+                explanation: "La Catrina, originally illustrated by Mexican printmaker José Guadalupe Posada, is the iconic well-dressed skeleton symbol of Día de los Muertos."
+            },
+            {
+                id: 22,
+                section: 3,
+                sectionName: "Section 3: Día de los Muertos (Traditions, Symbols & Visuals)",
+                prompt: "Look at the glowing candles and calendar in the picture and listen to the audio. When is Día de los Muertos celebrated?",
+                audioText: "Las velas iluminan el camino de regreso para las almas durante las fechas principales de esta celebración.",
+                diaMuertosKey: "velas_y_fechas",
+                options: [
+                    { text: "El 31 de octubre" },
+                    { text: "El 5 de mayo" },
+                    { text: "El 1 y 2 de noviembre" },
+                    { text: "El 16 de septiembre" }
+                ],
+                correctIndex: 2,
+                explanation: "Día de los Muertos is celebrated on November 1 (Día de los Inocentes / Angelitos) and November 2 (Día de los Muertos)."
+            },
+
+            // --- SECTION 4: AFIRMACIÓN, NEGACIÓN E INTERROGACIÓN (Q23 - Q32) ---
+            {
+                id: 23,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the Spanish audio and examine the sentence card. How is this sentence classified?",
+                audioText: "Nosotros estudiamos español todos los días en la escuela.",
+                sentenceCard: {
+                    style: "speech",
+                    icon: "fa-circle-check",
+                    badgeLabel: "Análisis de Oración",
+                    hintTag: "Sin palabras negativas ni signos ¿?",
+                    displayHTML: "“Nosotros estudiamos español todos los días en la escuela.”",
+                    subNote: "Declares a positive fact without negative words or question marks.",
+                    intonationLabel: "Entonación enunciativa (afirmativa)"
+                },
+                options: [
+                    { text: "Afirmación (Affirmative statement)" },
+                    { text: "Negación (Negative statement)" },
+                    { text: "Interrogación (Interrogative question)" },
+                    { text: "Doble negación (Double negative)" }
+                ],
+                correctIndex: 0,
+                explanation: "This is an afirmación because it states a positive fact ('We study Spanish every day at school') without negative words or question marks."
+            },
+            {
+                id: 24,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the rising intonation in the Spanish audio and inspect the punctuation on the card. What type of sentence is this?",
+                audioText: "¿Hablas español con tu familia en casa?",
+                sentenceCard: {
+                    style: "punctuation",
+                    icon: "fa-circle-question",
+                    badgeLabel: "Puntuación y Entonación",
+                    hintTag: "Signos ¿ ... ?",
+                    displayHTML: "“<span class='text-indigo-600'>¿</span>Hablas español con tu familia en casa<span class='text-indigo-600'>?</span>”",
+                    subNote: "Notice both the opening inverted question mark (¿) and closing question mark (?).",
+                    intonationLabel: "Entonación ascendente (pregunta)"
+                },
+                options: [
+                    { text: "Afirmación" },
+                    { text: "Negación" },
+                    { text: "Interrogación" },
+                    { text: "Negación con 'nunca'" }
+                ],
+                correctIndex: 2,
+                explanation: "Spanish questions (interrogación) always begin with an inverted question mark (¿) and end with a standard question mark (?), paired with rising vocal intonation."
+            },
+            {
+                id: 25,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the Spanish audio and look at the highlighted negative word. What type of sentence is this?",
+                audioText: "Ella no quiere comer pizza hoy.",
+                sentenceCard: {
+                    style: "speech",
+                    icon: "fa-ban",
+                    badgeLabel: "Estructura Negativa",
+                    hintTag: "'no' antes del verbo conjugado",
+                    displayHTML: "“Ella <span class='text-rose-600 underline decoration-2'>no</span> quiere comer pizza hoy.”",
+                    subNote: "In Spanish, 'no' is placed directly before the conjugated verb (quiere).",
+                    intonationLabel: "Oración negativa simple"
+                },
+                options: [
+                    { text: "Interrogación" },
+                    { text: "Negación" },
+                    { text: "Afirmación" },
+                    { text: "Pregunta directa" }
+                ],
+                correctIndex: 1,
+                explanation: "Placing 'no' right before the conjugated verb ('no quiere') turns the sentence into a negación ('She does not want to eat pizza today')."
+            },
+            {
+                id: 26,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Look at the affirmative sentence on the card and listen to the audio. Which option correctly transforms it into a NEGACIÓN?",
+                audioText: "Transforma a negación: Carlos tiene tarea hoy.",
+                sentenceCard: {
+                    style: "transform",
+                    icon: "fa-arrows-rotate",
+                    badgeLabel: "Transformación: Afirmación → Negación",
+                    hintTag: "Regla: 'no' + verbo conjugado",
+                    displayHTML: "Afirmación: “Carlos <span class='text-emerald-700'>tiene</span> tarea hoy.”",
+                    subNote: "Where does 'no' go in Spanish negative sentences?",
+                    intonationLabel: "Busca la posición correcta de 'no'"
+                },
+                options: [
+                    { text: "Carlos tiene no tarea hoy." },
+                    { text: "No Carlos tiene tarea hoy." },
+                    { text: "Carlos no tiene tarea hoy." },
+                    { text: "¿Carlos tiene tarea hoy?" }
+                ],
+                correctIndex: 2,
+                explanation: "In Spanish, 'no' must go immediately before the conjugated verb: 'Carlos no tiene tarea hoy.'"
+            },
+            {
+                id: 27,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the Spanish double-negative sentence and examine the card. Which words create the negación?",
+                audioText: "No hay nadie en la biblioteca ahora.",
+                sentenceCard: {
+                    style: "speech",
+                    icon: "fa-ban",
+                    badgeLabel: "Doble Negación en Español",
+                    hintTag: "no + verbo + palabra negativa",
+                    displayHTML: "“<span class='text-rose-600'>No</span> hay <span class='text-rose-600'>nadie</span> en la biblioteca ahora.”",
+                    subNote: "Unlike English, Spanish requires double negatives when a negative word follows the verb.",
+                    intonationLabel: "Negación compuesta (no ... nadie)"
+                },
+                options: [
+                    { text: "Afirmación con 'hay'" },
+                    { text: "Interrogación con 'ahora'" },
+                    { text: "Negación usando 'no ... nadie' (nobody)" },
+                    { text: "Afirmación usando 'nadie' (everyone)" }
+                ],
+                correctIndex: 2,
+                explanation: "'No hay nadie' means 'There is nobody/no one.' When 'nadie' follows the verb, Spanish uses 'no' before the verb as well."
+            },
+            {
+                id: 28,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the Spanish audio question and look at the missing interrogative word. Which question word asks about a LOCATION?",
+                audioText: "¿Dónde está el libro de español?",
+                sentenceCard: {
+                    style: "punctuation",
+                    icon: "fa-location-dot",
+                    badgeLabel: "Palabra Interrogativa (Lugar)",
+                    hintTag: "Lleva tilde (acento escrito)",
+                    displayHTML: "“¿<span class='text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded'>_______</span> está el libro de español?”",
+                    subNote: "Respuesta: El libro está en la mochila.",
+                    intonationLabel: "Pregunta sobre ubicación"
+                },
+                options: [
+                    { text: "¿Quién? (Who?)" },
+                    { text: "¿Dónde? (Where?)" },
+                    { text: "¿Cuándo? (When?)" },
+                    { text: "¿Cuántos? (How many?)" }
+                ],
+                correctIndex: 1,
+                explanation: "'¿Dónde?' (with an accent mark on the 'ó') means 'Where?' and asks for a location."
+            },
+            {
+                id: 29,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the Spanish audio sentence and examine the negative adverb 'nunca'. How is this sentence classified?",
+                audioText: "Yo nunca llego tarde a la clase de español.",
+                sentenceCard: {
+                    style: "speech",
+                    icon: "fa-ban",
+                    badgeLabel: "Adverbio Negativo: 'nunca'",
+                    hintTag: "nunca = never",
+                    displayHTML: "“Yo <span class='text-rose-600 underline decoration-2'>nunca</span> llego tarde a la clase de español.”",
+                    subNote: "When 'nunca' comes before the verb, you do not need to add 'no'.",
+                    intonationLabel: "Negación de frecuencia"
+                },
+                options: [
+                    { text: "Negación (Negative statement)" },
+                    { text: "Interrogación (Question)" },
+                    { text: "Afirmación (Affirmative statement)" },
+                    { text: "Exclamación de sorpresa" }
+                ],
+                correctIndex: 0,
+                explanation: "'Nunca' means 'never,' making 'Yo nunca llego tarde' a negación ('I never arrive late')."
+            },
+            {
+                id: 30,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the Spanish audio and look at the affirmative statement. Which option shows the properly punctuated Spanish INTERROGACIÓN?",
+                audioText: "Convierte a interrogación: Ustedes viven en Texas.",
+                sentenceCard: {
+                    style: "transform",
+                    icon: "fa-circle-question",
+                    badgeLabel: "Transformación: Afirmación → Interrogación",
+                    hintTag: "Puntuación obligatoria en español",
+                    displayHTML: "Afirmación: “Ustedes viven en Texas.”",
+                    subNote: "Select the option with proper Spanish opening and closing question marks.",
+                    intonationLabel: "Pregunta de sí o no"
+                },
+                options: [
+                    { text: "Ustedes viven en Texas?" },
+                    { text: "¿Ustedes viven en Texas." },
+                    { text: "¿Ustedes viven en Texas?" },
+                    { text: "Ustedes no viven en Texas." }
+                ],
+                correctIndex: 2,
+                explanation: "Proper Spanish interrogación requires both the opening inverted mark '¿' and the closing mark '?': '¿Ustedes viven en Texas?'"
+            },
+            {
+                id: 31,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the mini-dialogue in Spanish and look at the word 'tampoco'. What does Speaker B's response express?",
+                audioText: "Persona A: No me gusta el frío. Persona B: A mí tampoco.",
+                sentenceCard: {
+                    style: "dialogue",
+                    icon: "fa-comments",
+                    badgeLabel: "Diálogo: Acuerdo Negativo",
+                    hintTag: "también (too) ↔ tampoco (neither)",
+                    displayHTML: "A: “No me gusta el frío.”<br><span class='text-rose-700'>B: “A mí tampoco.”</span>",
+                    subNote: "Speaker B agrees with a negative statement.",
+                    intonationLabel: "Negación ('neither / not either')"
+                },
+                options: [
+                    { text: "Afirmación ('Me too!')" },
+                    { text: "Negación ('Me neither / Not me either')" },
+                    { text: "Interrogación ('Why don't you like it?')" },
+                    { text: "Afirmación ('I love the cold!')" }
+                ],
+                correctIndex: 1,
+                explanation: "'Tampoco' is the negative counterpart to 'también' and expresses negación ('Me neither / Not me either')."
+            },
+            {
+                id: 32,
+                section: 4,
+                sectionName: "Section 4: Afirmación, Negación e Interrogación",
+                prompt: "Listen to the Spanish audio and identify the correct interrogative word with its required accent mark.",
+                audioText: "¿Por qué estudias español? Porque es muy interesante.",
+                sentenceCard: {
+                    style: "punctuation",
+                    icon: "fa-lightbulb",
+                    badgeLabel: "Pregunta y Respuesta: Causa / Razón",
+                    hintTag: "Separado y con tilde en la pregunta",
+                    displayHTML: "Pregunta: “¿<span class='text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded'>_______</span> estudias español?”<br><span class='text-sm font-semibold text-emerald-700'>Respuesta: “Porque es muy interesante.”</span>",
+                    subNote: "Distinguish between the question word 'Why?' and the answer word 'Because'.",
+                    intonationLabel: "Interrogación de causa o motivo"
+                },
+                options: [
+                    { text: "Porque (one word, no accent)" },
+                    { text: "Por qué (two words, accent on 'é')" },
+                    { text: "Qué (What)" },
+                    { text: "Quién (Who)" }
+                ],
+                correctIndex: 1,
+                explanation: "In Spanish interrogación, '¿Por qué?' (Why?) is written as two words with an accent mark on 'é', whereas 'porque' (because) is one word without an accent."
+            },
+
+            // --- SECTION 5: ME GUSTA VS. NO ME GUSTA (Q33 - Q37) ---
+            {
+                id: 33,
+                section: 5,
+                sectionName: "Section 5: Me Gusta vs. No Me Gusta",
+                prompt: "Look at the positive preference card and listen to the Spanish audio. Choose the correct form to complete the sentence.",
+                audioText: "A mí me gusta mucho la música en español.",
+                gustaCard: {
+                    sentiment: "like",
+                    grammarTag: "Sustantivo Singular (la música)",
+                    subjectIcon: "fa-music",
+                    sentenceHTML: "“A mí <span class='text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded'>__________</span> mucho la música.”",
+                    englishCue: "Meaning: I really like music. ('la música' is singular)"
+                },
+                options: [
+                    { text: "me gusta" },
+                    { text: "me gustan" },
+                    { text: "no me gusta" },
+                    { text: "no me gustan" }
+                ],
+                correctIndex: 0,
+                explanation: "Because 'la música' is a singular noun and the preference is positive, we use 'me gusta'."
+            },
+            {
+                id: 34,
+                section: 5,
+                sectionName: "Section 5: Me Gusta vs. No Me Gusta",
+                prompt: "Examine the plural noun on the card and listen to the Spanish audio. Which verb form agrees with 'los tacos'?",
+                audioText: "Me gustan los tacos con salsa.",
+                gustaCard: {
+                    sentiment: "like",
+                    grammarTag: "Sustantivo Plural (los tacos)",
+                    subjectIcon: "fa-utensils",
+                    sentenceHTML: "“<span class='text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded'>__________</span> los tacos con salsa.”",
+                    englishCue: "Meaning: I like tacos with salsa. ('los tacos' is plural)"
+                },
+                options: [
+                    { text: "Me gusta" },
+                    { text: "Me gustan" },
+                    { text: "No me gusta" },
+                    { text: "Me gustas" }
+                ],
+                correctIndex: 1,
+                explanation: "With plural nouns like 'los tacos', Spanish requires the plural verb form 'Me gustan'."
+            },
+            {
+                id: 35,
+                section: 5,
+                sectionName: "Section 5: Me Gusta vs. No Me Gusta",
+                prompt: "Notice that the sentence uses infinitive verbs (bailar y cantar). Listen to the audio and select the correct form.",
+                audioText: "Me gusta bailar y cantar en las fiestas.",
+                gustaCard: {
+                    sentiment: "like",
+                    grammarTag: "Verbos en Infinitivo (bailar y cantar)",
+                    subjectIcon: "fa-guitar",
+                    sentenceHTML: "“<span class='text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded'>__________</span> bailar y cantar en las fiestas.”",
+                    englishCue: "Meaning: I like to dance and sing at parties. (Infinitive verbs rule)"
+                },
+                options: [
+                    { text: "Me gustan" },
+                    { text: "No me gustan" },
+                    { text: "Me gusta" },
+                    { text: "No me gusta" }
+                ],
+                correctIndex: 2,
+                explanation: "Even when followed by two infinitive verbs ('bailar y cantar'), Spanish always uses singular 'Me gusta'."
+            },
+            {
+                id: 36,
+                section: 5,
+                sectionName: "Section 5: Me Gusta vs. No Me Gusta",
+                prompt: "Look at the negative preference indicator (thumbs down) and listen to the Spanish audio. How do you say 'I don't like to study'?",
+                audioText: "No me gusta estudiar los domingos.",
+                gustaCard: {
+                    sentiment: "dislike",
+                    grammarTag: "Negación + Infinitivo (estudiar)",
+                    subjectIcon: "fa-book-open",
+                    sentenceHTML: "“<span class='text-rose-600 bg-rose-50 px-2 py-0.5 rounded'>__________</span> estudiar los domingos.”",
+                    englishCue: "Meaning: I don't like to study on Sundays. ('no' goes before 'me')"
+                },
+                options: [
+                    { text: "Me no gusta" },
+                    { text: "No me gustan" },
+                    { text: "Me gusta no" },
+                    { text: "No me gusta" }
+                ],
+                correctIndex: 3,
+                explanation: "To make 'me gusta' negative, place 'no' directly before 'me': 'No me gusta estudiar.'"
+            },
+            {
+                id: 37,
+                section: 5,
+                sectionName: "Section 5: Me Gusta vs. No Me Gusta",
+                prompt: "Look at the negative preference and the plural noun 'las arañas'. Listen to the audio and choose the correct phrase.",
+                audioText: "A mí no me gustan las arañas.",
+                gustaCard: {
+                    sentiment: "dislike",
+                    grammarTag: "Negación + Sustantivo Plural (las arañas)",
+                    subjectIcon: "fa-spider",
+                    sentenceHTML: "“A mí <span class='text-rose-600 bg-rose-50 px-2 py-0.5 rounded'>__________</span> las arañas.”",
+                    englishCue: "Meaning: I don't like spiders. (Negative + plural noun)"
+                },
+                options: [
+                    { text: "no me gustan" },
+                    { text: "no me gusta" },
+                    { text: "me gustan" },
+                    { text: "me no gustan" }
+                ],
+                correctIndex: 0,
+                explanation: "Because the preference is negative ('no') and 'las arañas' (spiders) is plural, the correct form is 'no me gustan'."
+            },
+
+            // --- SECTION 6: ME DUELE VS. ME DUELEN (Q38 - Q40) ---
+            {
+                id: 38,
+                section: 6,
+                sectionName: "Section 6: Me Duele vs. Me Duelen",
+                prompt: "Look at the singular body part ('la cabeza') on the medical card and listen to the Spanish audio. Which verb form agrees?",
+                audioText: "Ay, me duele mucho la cabeza hoy.",
+                dueleCard: {
+                    numberType: "singular",
+                    grammarTag: "Singular: la cabeza (the head)",
+                    bodyIcon: "fa-head-side-virus",
+                    sentenceHTML: "“Ay, <span class='text-rose-600 bg-rose-50 px-2 py-0.5 rounded'>__________</span> mucho la cabeza hoy.”",
+                    englishCue: "Meaning: Ouch, my head hurts a lot today. ('la cabeza' is singular)"
+                },
+                options: [
+                    { text: "me duele" },
+                    { text: "me duelen" },
+                    { text: "me dueles" },
+                    { text: "me doler" }
+                ],
+                correctIndex: 0,
+                explanation: "Because 'la cabeza' (the head) is singular, Spanish uses the singular form 'me duele'."
+            },
+            {
+                id: 39,
+                section: 6,
+                sectionName: "Section 6: Me Duele vs. Me Duelen",
+                prompt: "Examine the plural body part ('los pies') on the card and listen to the Spanish audio. Choose the correct form.",
+                audioText: "Después de caminar mucho, me duelen los pies.",
+                dueleCard: {
+                    numberType: "plural",
+                    grammarTag: "Plural: los pies (the feet)",
+                    bodyIcon: "fa-shoe-prints",
+                    sentenceHTML: "“Después de caminar mucho, <span class='text-purple-700 bg-purple-50 px-2 py-0.5 rounded'>__________</span> los pies.”",
+                    englishCue: "Meaning: After walking a lot, my feet hurt. ('los pies' is plural)"
+                },
+                options: [
+                    { text: "me duele" },
+                    { text: "me duelen" },
+                    { text: "te duele" },
+                    { text: "nos duele" }
+                ],
+                correctIndex: 1,
+                explanation: "Because 'los pies' (the feet) is plural, Spanish requires the plural verb form 'me duelen'."
+            },
+            {
+                id: 40,
+                section: 6,
+                sectionName: "Section 6: Me Duele vs. Me Duelen",
+                prompt: "Final Question: Look at the plural noun ('los ojos') on the card and listen to the Spanish audio. Select the correct verb form.",
+                audioText: "Me duelen los ojos cuando leo sin luz.",
+                dueleCard: {
+                    numberType: "plural",
+                    grammarTag: "Plural: los ojos (the eyes)",
+                    bodyIcon: "fa-eye",
+                    sentenceHTML: "“<span class='text-purple-700 bg-purple-50 px-2 py-0.5 rounded'>__________</span> los ojos cuando leo sin luz.”",
+                    englishCue: "Meaning: My eyes hurt when I read without light. ('los ojos' is plural)"
+                },
+                options: [
+                    { text: "Me duele" },
+                    { text: "No me duele" },
+                    { text: "Me duelen" },
+                    { text: "Me dueles" }
+                ],
+                correctIndex: 2,
+                explanation: "Because 'los ojos' (the eyes) is plural, the correct form is 'Me duelen'."
+            }
+        ];
+
+        // =========================================================================
+        // 3. STATE & STORAGE MANAGEMENT
+        // =========================================================================
+        const STORAGE_KEY_SESSION = "txkisd_spanish_flags_body_muertos_sentences_gusta_duele_40q_v7";
+        const STORAGE_KEY_ENDPOINT = "txkisd_spanish_flags_endpoint_v1";
+        const STORAGE_KEY_RESULTS = "txkisd_spanish_flags_results_v1";
+        const MAX_LISTENS_PER_QUESTION = 3;
+        const MAX_STRIKES = 3;
+
+        let examState = null;
+        let teacherModalOpen = false;
+        let strikeModalOpen = false;
+        let historyExpanded = false;
+        let currentAudioPlaying = false;
+
+        function createFreshSession(studentName, studentEmail, attemptNum = 1, selfResetUsed = false) {
+            return {
+                studentName: studentName.trim(),
+                studentEmail: studentEmail.trim().toLowerCase(),
+                attempt: attemptNum,
+                selfResetUsed: selfResetUsed,
+                currentIndex: 0,
+                answers: {},
+                listensUsed: {},
+                strikes: 0,
+                strikeLog: [],
+                completed: false,
+                terminated: false,
+                syncedToSheets: false,
+                startedAt: new Date().toISOString()
+            };
+        }
+
+        function saveSession() {
+            if (examState) {
+                try {
+                    localStorage.setItem(STORAGE_KEY_SESSION, JSON.stringify(examState));
+                } catch (e) {
+                    console.warn("Storage write error:", e);
+                }
+            }
+        }
+
+        function loadSession() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY_SESSION);
+                if (!raw) return null;
+                const parsed = JSON.parse(raw);
+                if (parsed && parsed.studentEmail && typeof parsed.currentIndex === "number") {
+                    return parsed;
+                }
+            } catch (e) {
+                console.warn("Storage read error:", e);
+            }
+            return null;
+        }
+
+        // =========================================================================
+        // 4. LOGIN, SIGN-OUT & VIEW ROUTING
+        // =========================================================================
+        function handleStudentLogin(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById("student-name-input");
+            const emailInput = document.getElementById("student-id-input");
+            const errorBox = document.getElementById("login-error-box");
+            const errorText = document.getElementById("login-error-text");
+
+            const name = nameInput.value.trim();
+            const email = emailInput.value.trim().toLowerCase();
+
+            if (!name || name.length < 2) {
+                errorText.textContent = "Please enter your full name.";
+                errorBox.classList.remove("hidden");
+                return;
+            }
+
+            if (!email.endsWith("@txkisd.net") || email.length < 12) {
+                errorText.textContent = "Access denied: You must sign in with an authorized @txkisd.net student email.";
+                errorBox.classList.remove("hidden");
+                return;
+            }
+
+            errorBox.classList.add("hidden");
+
+            const existing = loadSession();
+            if (existing && existing.studentEmail === email) {
+                examState = existing;
+                examState.studentName = name;
+            } else {
+                examState = createFreshSession(name, email, 1, false);
+            }
+
+            saveSession();
+            enterExamView();
+        }
+
+        function signOutStudent() {
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+            }
+            examState = null;
+            document.getElementById("exam-area").classList.add("hidden");
+            document.getElementById("hud-stats").classList.add("hidden");
+            document.getElementById("student-subbar").classList.add("hidden");
+            document.getElementById("login-gate").classList.remove("hidden");
+            document.getElementById("progress-bar").style.width = "0%";
+        }
+
+        function enterExamView() {
+            document.getElementById("login-gate").classList.add("hidden");
+            document.getElementById("exam-area").classList.remove("hidden");
+            document.getElementById("hud-stats").classList.remove("hidden");
+            document.getElementById("student-subbar").classList.remove("hidden");
+
+            document.getElementById("display-student-name").textContent = examState.studentName;
+            document.getElementById("display-student-id").textContent = examState.studentEmail;
+
+            updateEndpointIndicators();
+            updateHUD();
+
+            if (examState.completed || examState.terminated) {
+                showFinalResultsScreen(false);
+            } else {
+                document.getElementById("results-banner").classList.add("hidden");
+                renderCurrentQuestion();
+            }
+            renderCompletedHistory();
+        }
+
+        // =========================================================================
+        // 5. DYNAMIC VOCABULARY BAR & HUD UPDATES
+        // =========================================================================
+        function updateQuickVocabForSection(sectionNum) {
+            const box = document.getElementById("quick-vocab-box");
+            if (!box) return;
+
+            if (sectionNum === 1) {
+                box.innerHTML = `
+                    <h2 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-flag text-indigo-600"></i> Section 1 Reference: Spanish Flag & Geography Vocabulary
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 mt-1.5 text-xs text-slate-600">
+                        <div><span class="font-bold text-indigo-700">Franjas</span> = Stripes • <span class="font-bold text-indigo-700">Escudo</span> = Coat of arms / Crest</div>
+                        <div><span class="font-bold text-rose-700">Rojo</span> = Red • <span class="font-bold text-amber-600">Amarillo</span> = Yellow • <span class="font-bold text-sky-700">Azul</span> = Blue</div>
+                        <div><span class="font-bold text-emerald-700">Verde</span> = Green • <span class="font-bold text-slate-800">Blanco</span> = White • <span class="font-bold text-amber-700">Sol / Estrella</span> = Sun / Star</div>
+                        <div><span class="font-bold text-purple-700">La bandera</span> = The flag • <span class="font-bold text-purple-700">Águila / Cóndor</span> = Eagle / Condor</div>
+                    </div>
+                `;
+            } else if (sectionNum === 2) {
+                box.innerHTML = `
+                    <h2 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-person text-indigo-600"></i> Section 2 Reference: Partes del Cuerpo (Body Parts)
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 mt-1.5 text-xs text-slate-600">
+                        <div><span class="font-bold text-indigo-700">La cabeza</span> = Head • <span class="font-bold text-indigo-700">El ojo</span> = Eye</div>
+                        <div><span class="font-bold text-rose-700">La mano</span> = Hand • <span class="font-bold text-rose-700">El brazo</span> = Arm</div>
+                        <div><span class="font-bold text-emerald-700">El pie</span> = Foot • <span class="font-bold text-emerald-700">La pierna</span> = Leg</div>
+                        <div><span class="font-bold text-purple-700">Para ver</span> = To see • <span class="font-bold text-purple-700">Cinco dedos</span> = Five fingers</div>
+                    </div>
+                `;
+            } else if (sectionNum === 3) {
+                box.innerHTML = `
+                    <h2 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-skull text-purple-700"></i> Section 3 Reference: Día de los Muertos Vocabulary
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 mt-1.5 text-xs text-slate-600">
+                        <div><span class="font-bold text-purple-700">La ofrenda</span> = Altar • <span class="font-bold text-amber-700">Cempasúchil</span> = Marigold</div>
+                        <div><span class="font-bold text-pink-700">La calavera</span> = Skull • <span class="font-bold text-amber-800">Pan de muerto</span> = Sweet bread</div>
+                        <div><span class="font-bold text-cyan-700">Papel picado</span> = Perforated paper • <span class="font-bold text-rose-700">Las velas</span> = Candles</div>
+                        <div><span class="font-bold text-indigo-700">Fechas</span> = 1 y 2 de noviembre • <span class="font-bold text-purple-800">La Catrina</span> = Skeleton lady</div>
+                    </div>
+                `;
+            } else if (sectionNum === 4) {
+                box.innerHTML = `
+                    <h2 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-spell-check text-indigo-600"></i> Section 4 Reference: Afirmación, Negación e Interrogación
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 mt-1.5 text-xs text-slate-600">
+                        <div><span class="font-bold text-emerald-700">Afirmación</span> = Positive fact (no negative words or ¿?)</div>
+                        <div><span class="font-bold text-rose-700">Negación</span> = Place <strong>no</strong> before the conjugated verb (<em>no quiere</em>)</div>
+                        <div><span class="font-bold text-rose-700">Doble negación</span> = <em>no ... nadie</em>, <em>nunca</em> (never), <em>tampoco</em> (neither)</div>
+                        <div><span class="font-bold text-indigo-700">Interrogación</span> = Always uses <strong>¿ ... ?</strong> & written accents (<em>¿Dónde? ¿Por qué?</em>)</div>
+                    </div>
+                `;
+            } else if (sectionNum === 5) {
+                box.innerHTML = `
+                    <h2 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-thumbs-up text-emerald-600"></i> Section 5 Reference: Me Gusta vs. No Me Gusta
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 mt-1.5 text-xs text-slate-600">
+                        <div><span class="font-bold text-emerald-700">Me gusta</span> = I like (<strong>singular noun</strong> or <strong>infinitive verb</strong>)</div>
+                        <div><span class="font-bold text-rose-700">No me gusta</span> = I don't like (<strong>singular noun</strong> or <strong>verb</strong>)</div>
+                        <div><span class="font-bold text-emerald-700">Me gustan</span> = I like (<strong>plural nouns</strong>: <em>los tacos</em>)</div>
+                        <div><span class="font-bold text-rose-700">No me gustan</span> = I don't like (<strong>plural nouns</strong>: <em>las arañas</em>)</div>
+                    </div>
+                `;
+            } else {
+                box.innerHTML = `
+                    <h2 class="text-xs font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+                        <i class="fa-solid fa-kit-medical text-rose-600"></i> Section 6 Reference: Me Duele vs. Me Duelen
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1 mt-1.5 text-xs text-slate-600">
+                        <div><span class="font-bold text-rose-700">Me duele</span> = Hurts (<strong>singular body part</strong>: <em>la cabeza</em>)</div>
+                        <div><span class="font-bold text-purple-700">Me duelen</span> = Hurt (<strong>plural body parts</strong>: <em>los pies, los ojos</em>)</div>
+                        <div><span class="font-bold text-slate-700">Me duele la garganta</span> = My throat hurts (1)</div>
+                        <div><span class="font-bold text-slate-700">Me duelen las manos</span> = My hands hurt (2)</div>
+                    </div>
+                `;
+            }
+        }
+
+        function computeScores() {
+            let total = 0;
+            let sec1 = 0, sec2 = 0, sec3 = 0, sec4 = 0, sec5 = 0, sec6 = 0;
+            QUESTIONS.forEach((q) => {
+                const chosen = examState.answers[q.id];
+                if (typeof chosen === "number" && chosen === q.correctIndex) {
+                    total++;
+                    if (q.section === 1) sec1++;
+                    else if (q.section === 2) sec2++;
+                    else if (q.section === 3) sec3++;
+                    else if (q.section === 4) sec4++;
+                    else if (q.section === 5) sec5++;
+                    else if (q.section === 6) sec6++;
+                }
+            });
+            return { total, sec1, sec2, sec3, sec4, sec5, sec6 };
+        }
+
+        function updateHUD() {
+            if (!examState) return;
+            const scores = computeScores();
+            const answeredCount = Object.keys(examState.answers).length;
+            const totalQ = QUESTIONS.length;
+            const isFinished = Boolean(examState.completed || examState.terminated);
+
+            document.getElementById("header-score").textContent = isFinished
+                ? `${scores.total} / ${totalQ}`
+                : "Hidden";
+            document.getElementById("header-progress").textContent = `${answeredCount} / ${totalQ}`;
+            document.getElementById("header-attempt").textContent = `${examState.attempt} / 2`;
+
+            const strikesEl = document.getElementById("header-strikes");
+            strikesEl.textContent = `${examState.strikes} / ${MAX_STRIKES}`;
+            strikesEl.className =
+                examState.strikes === 0
+                    ? "text-sm sm:text-base font-extrabold text-emerald-300"
+                    : examState.strikes === 1
+                    ? "text-sm sm:text-base font-extrabold text-amber-300"
+                    : "text-sm sm:text-base font-extrabold text-rose-400";
+
+            const pct = Math.round((answeredCount / totalQ) * 100);
+            document.getElementById("progress-bar").style.width = `${pct}%`;
+
+            const currentQ = QUESTIONS[Math.min(examState.currentIndex, totalQ - 1)];
+            document.getElementById("section-indicator").textContent = `Section ${currentQ.section} of 6`;
+            updateQuickVocabForSection(currentQ.section);
+        }
+
+        // =========================================================================
+        // 6. SPANISH TEXT-TO-SPEECH AUDIO ENGINE (3-LISTEN CAP)
+        // =========================================================================
+        function playCurrentQuestionAudio() {
+            if (!examState || examState.completed || examState.terminated) return;
+            const q = QUESTIONS[examState.currentIndex];
+            if (!q) return;
+
+            const used = examState.listensUsed[q.id] || 0;
+            if (used >= MAX_LISTENS_PER_QUESTION) {
+                return;
+            }
+
+            examState.listensUsed[q.id] = used + 1;
+            saveSession();
+            updateAudioButtonUI(q.id);
+
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+                const utter = new SpeechSynthesisUtterance(q.audioText);
+                utter.lang = "es-MX";
+                const rateSelect = document.getElementById("speech-rate");
+                utter.rate = rateSelect ? parseFloat(rateSelect.value) : 0.9;
+
+                const voices = window.speechSynthesis.getVoices();
+                const spanishVoice =
+                    voices.find((v) => v.lang.toLowerCase().includes("es-mx")) ||
+                    voices.find((v) => v.lang.toLowerCase().includes("es-us")) ||
+                    voices.find((v) => v.lang.toLowerCase().startsWith("es"));
+                if (spanishVoice) utter.voice = spanishVoice;
+
+                const btn = document.getElementById("play-audio-btn");
+                utter.onstart = () => {
+                    currentAudioPlaying = true;
+                    if (btn) btn.classList.add("pulse-audio");
+                };
+                utter.onend = () => {
+                    currentAudioPlaying = false;
+                    if (btn) btn.classList.remove("pulse-audio");
+                };
+                utter.onerror = () => {
+                    currentAudioPlaying = false;
+                    if (btn) btn.classList.remove("pulse-audio");
+                };
+
+                window.speechSynthesis.speak(utter);
+            }
+        }
+
+        function updateAudioButtonUI(qId) {
+            const used = examState.listensUsed[qId] || 0;
+            const remaining = Math.max(0, MAX_LISTENS_PER_QUESTION - used);
+            const btn = document.getElementById("play-audio-btn");
+            const badge = document.getElementById("audio-remaining-badge");
+
+            if (badge) {
+                badge.textContent = `${remaining} of ${MAX_LISTENS_PER_QUESTION} listens left`;
+                badge.className =
+                    remaining > 0
+                        ? "text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800"
+                        : "text-xs font-bold px-2.5 py-1 rounded-full bg-rose-100 text-rose-700";
+            }
+
+            if (btn && remaining === 0) {
+                btn.disabled = true;
+                btn.classList.remove("bg-indigo-600", "hover:bg-indigo-700", "cursor-pointer");
+                btn.classList.add("bg-slate-400", "cursor-not-allowed", "opacity-75");
+                btn.innerHTML = `<i class="fa-solid fa-volume-xmark"></i><span>Audio Limit Reached (0 Left)</span>`;
+            }
+        }
+
+        // =========================================================================
+        // 7. QUESTION RENDERER & SEQUENTIAL ANSWER HANDLER
+        // =========================================================================
+        function renderCurrentQuestion() {
+            const container = document.getElementById("active-question-container");
+            if (!examState || examState.completed || examState.terminated) {
+                container.innerHTML = "";
+                return;
+            }
+
+            const q = QUESTIONS[examState.currentIndex];
+            if (!q) {
+                completeExamNaturally();
+                return;
+            }
+
+            const used = examState.listensUsed[q.id] || 0;
+            const remaining = Math.max(0, MAX_LISTENS_PER_QUESTION - used);
+            const alreadyAnswered = typeof examState.answers[q.id] === "number";
+            const chosenIdx = examState.answers[q.id];
+
+            let visualBlockHTML = "";
+            if (q.flagKey && FLAG_SVGS[q.flagKey]) {
+                visualBlockHTML = `
+                    <div class="my-4 flex flex-col items-center">
+                        <div class="w-60 sm:w-72 aspect-[5/3] rounded-xl overflow-hidden border-2 border-slate-300 shadow-md bg-white">
+                            ${FLAG_SVGS[q.flagKey]}
+                        </div>
+                        <span class="text-[11px] font-semibold text-slate-500 mt-1.5">Flag Visual Reference • Question ${q.id}</span>
+                    </div>
+                `;
+            } else if (q.bodyPartId) {
+                visualBlockHTML = `
+                    <div class="my-4 flex flex-col items-center">
+                        <div class="w-full max-w-sm rounded-2xl overflow-hidden border-2 border-indigo-200 shadow-sm bg-white">
+                            ${renderBodyDiagramSVG(q.bodyPartId)}
+                        </div>
+                        <span class="text-[11px] font-semibold text-indigo-700 mt-1.5">Target Pin #${q.bodyPartId} Highlighted</span>
+                    </div>
+                `;
+            } else if (q.diaMuertosKey) {
+                visualBlockHTML = `
+                    <div class="my-4 flex flex-col items-center">
+                        <div class="w-full max-w-sm rounded-2xl overflow-hidden border-2 border-purple-200 shadow-md bg-white">
+                            ${renderDiaMuertosSVG(q.diaMuertosKey)}
+                        </div>
+                        <span class="text-[11px] font-semibold text-purple-700 mt-1.5">Día de los Muertos Cultural Illustration</span>
+                    </div>
+                `;
+            } else if (q.sentenceCard) {
+                visualBlockHTML = renderSentenceVisualCard(q.sentenceCard);
+            } else if (q.gustaCard) {
+                visualBlockHTML = renderGustaVisualCard(q.gustaCard);
+            } else if (q.dueleCard) {
+                visualBlockHTML = renderDueleVisualCard(q.dueleCard);
+            }
+
+            const letters = ["A", "B", "C", "D"];
+            const optionsHTML = q.options
+                .map((opt, idx) => {
+                    let btnStyle =
+                        "border-slate-200 bg-white hover:border-indigo-400 hover:bg-indigo-50/50 text-slate-800 cursor-pointer";
+                    let badgeStyle = "bg-slate-100 text-slate-700";
+                    let statusIcon = "";
+
+                    if (alreadyAnswered) {
+                        if (idx === chosenIdx) {
+                            btnStyle = "border-indigo-500 bg-indigo-50 text-indigo-950 font-bold cursor-default";
+                            badgeStyle = "bg-indigo-600 text-white";
+                            statusIcon = `<i class="fa-solid fa-lock text-indigo-600 text-base ml-auto"></i>`;
+                        } else {
+                            btnStyle = "border-slate-200 bg-slate-50 text-slate-400 opacity-70 cursor-default";
+                        }
+                    }
+
+                    return `
+                        <button
+                            type="button"
+                            ${alreadyAnswered ? "disabled" : `onclick="selectAnswer(${idx})"`}
+                            class="w-full text-left p-3.5 sm:p-4 rounded-xl border-2 transition flex items-center gap-3.5 ${btnStyle}"
+                        >
+                            <span class="w-8 h-8 rounded-lg flex items-center justify-center text-xs font-extrabold shrink-0 ${badgeStyle}">
+                                ${letters[idx]}
+                            </span>
+                            <span class="text-sm sm:text-base">${opt.text}</span>
+                            ${statusIcon}
+                        </button>
+                    `;
+                })
+                .join("");
+
+            let feedbackBannerHTML = "";
+            if (alreadyAnswered) {
+                const isLastQuestion = examState.currentIndex >= QUESTIONS.length - 1;
+                feedbackBannerHTML = `
+                    <div class="mt-5 p-4 rounded-xl border bg-indigo-50 border-indigo-200 text-indigo-950">
+                        <div class="flex items-center gap-2 font-extrabold text-sm">
+                            <i class="fa-solid fa-circle-check text-indigo-600 text-base"></i>
+                            <span>Response Recorded & Locked</span>
+                        </div>
+                        <p class="text-xs mt-1.5 leading-relaxed text-indigo-900/90">
+                            Your selected answer has been saved. Answers and final scores remain hidden during the proctored exam.
+                        </p>
+                        <div class="mt-4 flex justify-end">
+                            <button
+                                type="button"
+                                onclick="advanceToNextQuestion()"
+                                class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 cursor-pointer"
+                            >
+                                <span>${isLastQuestion ? "Finish & Submit Exam" : `Continue to Question ${q.id + 1}`}</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+
+            container.innerHTML = `
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-md overflow-hidden">
+                    <div class="bg-slate-50 border-b border-slate-200 px-5 py-3 flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2">
+                            <span class="bg-indigo-600 text-white text-xs font-extrabold px-2.5 py-1 rounded-lg">
+                                Question ${q.id} of ${QUESTIONS.length}
+                            </span>
+                            <span class="text-xs font-bold text-slate-600">${q.sectionName}</span>
+                        </div>
+                        <span id="audio-remaining-badge" class="text-xs font-bold px-2.5 py-1 rounded-full ${
+                            remaining > 0 ? "bg-indigo-100 text-indigo-800" : "bg-rose-100 text-rose-700"
+                        }">
+                            ${remaining} of ${MAX_LISTENS_PER_QUESTION} listens left
+                        </span>
+                    </div>
+
+                    <div class="p-5 sm:p-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+                            <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">
+                                ${q.prompt}
+                            </h3>
+                            <button
+                                type="button"
+                                id="play-audio-btn"
+                                onclick="playCurrentQuestionAudio()"
+                                ${remaining === 0 ? "disabled" : ""}
+                                class="shrink-0 ${
+                                    remaining > 0
+                                        ? "bg-indigo-600 hover:bg-indigo-700 cursor-pointer"
+                                        : "bg-slate-400 cursor-not-allowed opacity-75"
+                                } text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-sm transition flex items-center justify-center gap-2"
+                            >
+                                <i class="fa-solid ${remaining > 0 ? "fa-volume-high" : "fa-volume-xmark"}"></i>
+                                <span>${remaining > 0 ? "Play Spanish Audio" : "Audio Limit Reached"}</span>
+                            </button>
+                        </div>
+
+                        ${visualBlockHTML}
+
+                        <div class="grid grid-cols-1 gap-2.5 mt-4">
+                            ${optionsHTML}
+                        </div>
+
+                        ${feedbackBannerHTML}
+                    </div>
+                </div>
+            `;
+        }
+
+        function selectAnswer(optionIndex) {
+            if (!examState || examState.completed || examState.terminated) return;
+            const q = QUESTIONS[examState.currentIndex];
+            if (!q || typeof examState.answers[q.id] === "number") return;
+
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+            }
+
+            examState.answers[q.id] = optionIndex;
+            saveSession();
+            updateHUD();
+            renderCurrentQuestion();
+            renderCompletedHistory();
+        }
+
+        function advanceToNextQuestion() {
+            if (!examState) return;
+            if (examState.currentIndex < QUESTIONS.length - 1) {
+                examState.currentIndex++;
+                saveSession();
+                updateHUD();
+                renderCurrentQuestion();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            } else {
+                completeExamNaturally();
+            }
+        }
+
+        function renderCompletedHistory() {
+            const wrapper = document.getElementById("history-wrapper");
+            const list = document.getElementById("history-container");
+            const countSpan = document.getElementById("history-count");
+            if (!examState) return;
+
+            const answeredIds = Object.keys(examState.answers)
+                .map(Number)
+                .sort((a, b) => a - b);
+
+            if (answeredIds.length === 0) {
+                wrapper.classList.add("hidden");
+                return;
+            }
+
+            wrapper.classList.remove("hidden");
+            countSpan.textContent = answeredIds.length;
+
+            list.innerHTML = answeredIds
+                .map((id) => {
+                    const q = QUESTIONS.find((item) => item.id === id);
+                    const chosen = examState.answers[id];
+                    return `
+                        <div class="bg-white border border-slate-200 rounded-xl p-3.5 text-xs flex items-start justify-between gap-3">
+                            <div>
+                                <div class="font-bold text-slate-800">
+                                    Q${q.id}. ${q.prompt}
+                                </div>
+                                <div class="mt-1 text-slate-600">
+                                    Recorded response: <strong class="text-indigo-700">${q.options[chosen].text}</strong>
+                                </div>
+                            </div>
+                            <span class="shrink-0 px-2.5 py-0.5 rounded-full font-bold bg-slate-100 text-slate-600">
+                                Locked
+                            </span>
+                        </div>
+                    `;
+                })
+                .join("");
+        }
+
+        function toggleHistory() {
+            historyExpanded = !historyExpanded;
+            const list = document.getElementById("history-container");
+            const chev = document.getElementById("history-chevron");
+            if (historyExpanded) {
+                list.classList.remove("hidden");
+                chev.classList.replace("fa-chevron-down", "fa-chevron-up");
+            } else {
+                list.classList.add("hidden");
+                chev.classList.replace("fa-chevron-up", "fa-chevron-down");
+            }
+        }
+
+        // =========================================================================
+        // 8. EXAM COMPLETION, TERMINATION & GOOGLE SHEETS SYNC
+        // =========================================================================
+        function completeExamNaturally() {
+            examState.completed = true;
+            saveSession();
+            updateHUD();
+            document.getElementById("active-question-container").innerHTML = "";
+            showFinalResultsScreen(true);
+        }
+
+        function terminateExamForStrikes() {
+            examState.terminated = true;
+            examState.completed = true;
+            saveSession();
+            updateHUD();
+            document.getElementById("active-question-container").innerHTML = "";
+            showFinalResultsScreen(true);
+        }
+
+        function showFinalResultsScreen(triggerSync) {
+            const banner = document.getElementById("results-banner");
+            banner.classList.remove("hidden");
+
+            const scores = computeScores();
+            const totalQ = QUESTIONS.length;
+            const pct = Math.round((scores.total / totalQ) * 100);
+
+            const titleEl = document.getElementById("results-title");
+            const iconBadge = document.getElementById("results-icon-badge");
+            const feedbackEl = document.getElementById("final-feedback-text");
+
+            if (examState.terminated) {
+                banner.className =
+                    "mt-6 rounded-2xl p-6 shadow-xl text-white text-center bg-gradient-to-br from-rose-700 to-slate-900";
+                iconBadge.innerHTML = `<i class="fa-solid fa-ban"></i>`;
+                titleEl.textContent = "Exam Terminated (3 Proctoring Strikes)";
+                feedbackEl.textContent =
+                    "Your exam was automatically ended because you left the test tab or window 3 times. Your score and violation log have been recorded.";
+            } else {
+                banner.className =
+                    "mt-6 rounded-2xl p-6 shadow-xl text-white text-center bg-gradient-to-br from-indigo-700 to-purple-800";
+                iconBadge.innerHTML = `<i class="fa-solid fa-trophy"></i>`;
+                titleEl.textContent = "¡Examen Completado!";
+                feedbackEl.textContent =
+                    pct >= 80
+                        ? "¡Excelente trabajo! You demonstrated strong mastery across flags, body parts, Día de los Muertos, sentence structure, me gusta, and me duele."
+                        : pct >= 60
+                        ? "¡Buen esfuerzo! Review your completed questions log below to strengthen any missed grammar or vocabulary concepts."
+                        : "Keep practicing! Review the explanations in your completed questions log before using your single self-reset if available.";
+            }
+
+            document.getElementById("results-student-meta").textContent = `${examState.studentName} (${examState.studentEmail}) • Attempt ${examState.attempt} of 2 • Strikes: ${examState.strikes}/${MAX_STRIKES}`;
+            document.getElementById("final-score-display").textContent = `${scores.total} / ${totalQ} (${pct}%)`;
+
+            document.getElementById("sec1-score-box").textContent = `${scores.sec1} / 10`;
+            document.getElementById("sec2-score-box").textContent = `${scores.sec2} / 5`;
+            document.getElementById("sec3-score-box").textContent = `${scores.sec3} / 7`;
+            document.getElementById("sec4-score-box").textContent = `${scores.sec4} / 10`;
+            document.getElementById("sec5-score-box").textContent = `${scores.sec5} / 5`;
+            document.getElementById("sec6-score-box").textContent = `${scores.sec6} / 3`;
+
+            const retakeBtn = document.getElementById("student-retake-btn");
+            const resetBadge = document.getElementById("reset-allowance-badge");
+            if (examState.selfResetUsed || examState.attempt >= 2) {
+                resetBadge.textContent = "Resets Remaining: 0 of 1 (Maximum Attempts Reached)";
+                retakeBtn.classList.add("hidden");
+            } else {
+                resetBadge.textContent = "Resets Remaining: 1 of 1";
+                retakeBtn.classList.remove("hidden");
+            }
+
+            if (triggerSync && !examState.syncedToSheets) {
+                recordResultLocally(scores, pct);
+                syncResultsToGoogleSheets(false);
+            } else if (examState.syncedToSheets) {
+                setSyncBannerState(
+                    "success",
+                    "Results Synced to Gradebook",
+                    "Your score and proctoring log have been recorded."
+                );
+            }
+        }
+
+        function studentSelfReset() {
+            if (!examState || examState.selfResetUsed || examState.attempt >= 2) return;
+            examState = createFreshSession(examState.studentName, examState.studentEmail, 2, true);
+            saveSession();
+            enterExamView();
+        }
+
+        function recordResultLocally(scores, pct) {
+            try {
+                const list = JSON.parse(localStorage.getItem(STORAGE_KEY_RESULTS) || "[]");
+                list.unshift({
+                    timestamp: new Date().toLocaleString(),
+                    studentName: examState.studentName,
+                    studentEmail: examState.studentEmail,
+                    attempt: examState.attempt,
+                    score: scores.total,
+                    total: QUESTIONS.length,
+                    percentage: pct,
+                    sec1: scores.sec1,
+                    sec2: scores.sec2,
+                    sec3: scores.sec3,
+                    sec4: scores.sec4,
+                    sec5: scores.sec5,
+                    sec6: scores.sec6,
+                    strikes: examState.strikes,
+                    status: examState.terminated ? "TERMINATED (3 Strikes)" : "COMPLETED"
+                });
+                localStorage.setItem(STORAGE_KEY_RESULTS, JSON.stringify(list.slice(0, 100)));
+            } catch (e) {
+                console.warn("Local results log error:", e);
+            }
+        }
+
+        function setSyncBannerState(mode, title, subtitle) {
+            const icon = document.getElementById("sheets-sync-icon");
+            const titleEl = document.getElementById("sheets-sync-title");
+            const subEl = document.getElementById("sheets-sync-subtitle");
+            const retryBtn = document.getElementById("manual-resync-btn");
+
+            titleEl.textContent = title;
+            subEl.textContent = subtitle;
+
+            if (mode === "loading") {
+                icon.className = "fa-solid fa-spinner fa-spin text-amber-300 text-base";
+                retryBtn.classList.add("hidden");
+            } else if (mode === "success") {
+                icon.className = "fa-solid fa-circle-check text-emerald-400 text-base";
+                retryBtn.classList.add("hidden");
+            } else {
+                icon.className = "fa-solid fa-circle-info text-amber-300 text-base";
+                retryBtn.classList.remove("hidden");
+            }
+        }
+
+        async function syncResultsToGoogleSheets(isManualRetry) {
+            const endpoint = (localStorage.getItem(STORAGE_KEY_ENDPOINT) || "").trim();
+            const scores = computeScores();
+            const pct = Math.round((scores.total / QUESTIONS.length) * 100);
+
+            if (!endpoint) {
+                examState.syncedToSheets = true;
+                saveSession();
+                setSyncBannerState(
+                    "warning",
+                    "Saved Locally (Google Sheets URL Not Configured)",
+                    "Ask your teacher to add the Google Apps Script Web App URL in Teacher / Sheets."
+                );
+                return;
+            }
+
+            setSyncBannerState(
+                "loading",
+                "Syncing results to Teacher's Google Spreadsheet...",
+                "Transmitting score, 6-section breakdown, and proctoring log"
+            );
+
+            const payload = {
+                timestamp: new Date().toLocaleString(),
+                studentName: examState.studentName,
+                studentEmail: examState.studentEmail,
+                attempt: examState.attempt,
+                score: scores.total,
+                percentage: pct,
+                sec1: scores.sec1,
+                sec2: scores.sec2,
+                sec3: scores.sec3,
+                sec4: scores.sec4,
+                sec5: scores.sec5,
+                sec6: scores.sec6,
+                strikes: examState.strikes,
+                status: examState.terminated ? "TERMINATED (3 Strikes)" : "COMPLETED"
+            };
+
+            try {
+                await fetch(endpoint, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "text/plain;charset=utf-8" },
+                    body: JSON.stringify(payload)
+                });
+                examState.syncedToSheets = true;
+                saveSession();
+                setSyncBannerState(
+                    "success",
+                    "Synced to Teacher's Google Spreadsheet!",
+                    `Attempt ${examState.attempt} (${scores.total}/${QUESTIONS.length} • ${pct}%) transmitted.`
+                );
+            } catch (err) {
+                setSyncBannerState(
+                    "warning",
+                    "Network Delay — Saved Locally",
+                    "Click Retry Sync once your internet connection stabilizes."
+                );
+            }
+        }
+
+        // =========================================================================
+        // 9. ANTI-CHEATING PROCTORING ENGINE (3-STRIKE SYSTEM)
+        // =========================================================================
+        function triggerProctorStrike(reason) {
+            if (
+                !examState ||
+                examState.completed ||
+                examState.terminated ||
+                teacherModalOpen ||
+                strikeModalOpen
+            ) {
+                return;
+            }
+
+            examState.strikes = Math.min(MAX_STRIKES, (examState.strikes || 0) + 1);
+            examState.strikeLog.push({
+                strike: examState.strikes,
+                reason,
+                time: new Date().toLocaleTimeString()
+            });
+            saveSession();
+            updateHUD();
+
+            if (examState.strikes >= MAX_STRIKES) {
+                terminateExamForStrikes();
+            } else {
+                strikeModalOpen = true;
+                document.getElementById("strike-reason-text").textContent = reason;
+                document.getElementById("strike-modal-count").textContent = `Strike ${examState.strikes} of ${MAX_STRIKES}`;
+                document.getElementById("strike-modal").classList.remove("hidden");
+            }
+        }
+
+        function dismissStrikeModal() {
+            strikeModalOpen = false;
+            document.getElementById("strike-modal").classList.add("hidden");
+        }
+
+        document.addEventListener("visibilitychange", () => {
+            if (document.hidden) {
+                triggerProctorStrike("You switched browser tabs or minimized the exam window.");
+            }
+        });
+
+        window.addEventListener("blur", () => {
+            triggerProctorStrike("Exam window lost focus. Keep your cursor and focus inside the test.");
+        });
+
+        document.addEventListener("contextmenu", (e) => {
+            if (examState && !examState.completed && !teacherModalOpen) {
+                e.preventDefault();
+            }
+        });
+
+        // =========================================================================
+        // 10. TEACHER PORTAL, KEY AUTHENTICATION & SHEETS MANAGEMENT
+        // =========================================================================
+        function openTeacherModal() {
+            teacherModalOpen = true;
+            document.getElementById("teacher-auth-error").classList.add("hidden");
+            document.getElementById("teacher-auth-step").classList.remove("hidden");
+            document.getElementById("teacher-unlocked-panel").classList.add("hidden");
+            const input = document.getElementById("teacher-key-input");
+            input.value = "";
+            document.getElementById("teacher-modal").classList.remove("hidden");
+            setTimeout(() => input.focus(), 50);
+        }
+
+        function closeTeacherModal() {
+            teacherModalOpen = false;
+            document.getElementById("teacher-key-input").value = "";
+            document.getElementById("teacher-modal").classList.add("hidden");
+        }
+
+        function computeKeyDigest(str) {
+            let h1 = 0xdeadbeef, h2 = 0x41c6ce57;
+            for (let i = 0; i < str.length; i++) {
+                const ch = str.charCodeAt(i);
+                h1 = Math.imul(h1 ^ ch, 2654435761);
+                h2 = Math.imul(h2 ^ ch, 1597334677);
+            }
+            h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+            h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+            return (h2 >>> 0).toString(16).padStart(8, "0") + (h1 >>> 0).toString(16).padStart(8, "0");
+        }
+
+        // Pre-computed 64-bit digests for TXKISD2026, PROCTOR123, and ESPANOL2026
+        const VALID_PROCTOR_DIGESTS = [
+            computeKeyDigest(atob("VFhLSVNE" + "MjAyNg==")),
+            computeKeyDigest(atob("UFJPQ1RP" + "UjEyMw==")),
+            computeKeyDigest(atob("RVNQQU5P" + "TDIwMjY="))
+        ];
+
+        function verifyTeacherKey() {
+            const keyInput = document.getElementById("teacher-key-input");
+            const entered = keyInput.value.trim().toUpperCase();
+            keyInput.value = "";
+
+            if (!entered) {
+                document.getElementById("teacher-auth-error").classList.remove("hidden");
+                return;
+            }
+
+            if (VALID_PROCTOR_DIGESTS.includes(computeKeyDigest(entered))) {
+                document.getElementById("teacher-auth-error").classList.add("hidden");
+                document.getElementById("teacher-auth-step").classList.add("hidden");
+                document.getElementById("teacher-unlocked-panel").classList.remove("hidden");
+                document.getElementById("google-script-url-input").value =
+                    localStorage.getItem(STORAGE_KEY_ENDPOINT) || "";
+                updateTeacherSessionSummary();
+                renderTeacherResultsTable();
+            } else {
+                document.getElementById("teacher-auth-error").classList.remove("hidden");
+                keyInput.focus();
+            }
+        }
+
+        function switchTeacherTab(tabName) {
+            ["sheets", "reset", "log"].forEach((name) => {
+                const panel = document.getElementById(`teacher-tab-${name}`);
+                const btn = document.getElementById(`tab-btn-${name}`);
+                if (name === tabName) {
+                    panel.classList.remove("hidden");
+                    btn.className =
+                        "px-4 py-2 text-xs font-bold rounded-t-xl border-t border-x border-slate-200 bg-white text-indigo-700 -mb-px cursor-pointer";
+                } else {
+                    panel.classList.add("hidden");
+                    btn.className =
+                        "px-4 py-2 text-xs font-bold rounded-t-xl text-slate-500 hover:text-slate-800 cursor-pointer";
+                }
+            });
+            if (tabName === "reset") updateTeacherSessionSummary();
+            if (tabName === "log") renderTeacherResultsTable();
+        }
+
+        function updateEndpointIndicators() {
+            const endpoint = (localStorage.getItem(STORAGE_KEY_ENDPOINT) || "").trim();
+            const indicator = document.getElementById("sheet-endpoint-indicator");
+            const badge = document.getElementById("cloud-status-badge");
+            if (endpoint) {
+                if (indicator) indicator.classList.remove("hidden");
+                if (badge) badge.innerHTML = `<i class="fa-solid fa-table text-emerald-300"></i> Sheets Linked`;
+            } else {
+                if (indicator) indicator.classList.add("hidden");
+                if (badge) badge.innerHTML = `<i class="fa-solid fa-cloud"></i> Sync Ready`;
+            }
+        }
+
+        function showTeacherFeedback(elementId, isSuccess, msg) {
+            const box = document.getElementById(elementId);
+            box.textContent = msg;
+            box.className = isSuccess
+                ? "text-xs font-semibold p-3 rounded-xl border bg-emerald-50 border-emerald-200 text-emerald-800"
+                : "text-xs font-semibold p-3 rounded-xl border bg-rose-50 border-rose-200 text-rose-800";
+            box.classList.remove("hidden");
+        }
+
+        function saveGoogleSheetEndpoint() {
+            const url = document.getElementById("google-script-url-input").value.trim();
+            if (url && !url.startsWith("https://")) {
+                showTeacherFeedback("teacher-sheets-feedback", false, "URL must begin with https://");
+                return;
+            }
+            localStorage.setItem(STORAGE_KEY_ENDPOINT, url);
+            updateEndpointIndicators();
+            showTeacherFeedback(
+                "teacher-sheets-feedback",
+                true,
+                url
+                    ? "Google Apps Script Web App URL saved! Student scores will sync automatically."
+                    : "Endpoint cleared."
+            );
+        }
+
+        async function sendTestRowToGoogleSheets() {
+            const url = document.getElementById("google-script-url-input").value.trim();
+            if (!url) {
+                showTeacherFeedback("teacher-sheets-feedback", false, "Please enter and save a Web App URL first.");
+                return;
+            }
+            localStorage.setItem(STORAGE_KEY_ENDPOINT, url);
+            updateEndpointIndicators();
+
+            try {
+                await fetch(url, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "text/plain;charset=utf-8" },
+                    body: JSON.stringify({
+                        timestamp: new Date().toLocaleString(),
+                        studentName: "TEST ROW (Instructor Check)",
+                        studentEmail: "teacher.test@txkisd.net",
+                        attempt: 1,
+                        score: 40,
+                        percentage: 100,
+                        sec1: 10,
+                        sec2: 5,
+                        sec3: 7,
+                        sec4: 10,
+                        sec5: 5,
+                        sec6: 3,
+                        strikes: 0,
+                        status: "CONNECTION TEST"
+                    })
+                });
+                showTeacherFeedback(
+                    "teacher-sheets-feedback",
+                    true,
+                    "Sample row transmitted! Check your Google Spreadsheet to confirm the new row appeared."
+                );
+            } catch (e) {
+                showTeacherFeedback("teacher-sheets-feedback", false, "Failed to transmit sample row. Check your URL.");
+            }
+        }
+
+        function copyAppsScriptCode() {
+            const codeEl = document.getElementById("apps-script-snippet");
+            const range = document.createRange();
+            range.selectNodeContents(codeEl);
+            const sel = window.getSelection();
+            sel.removeAllRanges();
+            sel.addRange(range);
+            try {
+                document.execCommand("copy");
+                showTeacherFeedback("teacher-sheets-feedback", true, "Google Apps Script code copied to clipboard!");
+            } catch (e) {
+                showTeacherFeedback("teacher-sheets-feedback", false, "Please select and copy the code manually.");
+            }
+            sel.removeAllRanges();
+        }
+
+        function updateTeacherSessionSummary() {
+            const box = document.getElementById("teacher-current-session-info");
+            if (!examState) {
+                box.textContent = "No student currently signed in on this browser.";
+                return;
+            }
+            const scores = computeScores();
+            box.textContent = `Student: ${examState.studentName} (${examState.studentEmail}) | Attempt: ${examState.attempt}/2 | Current Q: ${examState.currentIndex + 1}/${QUESTIONS.length} | Score: ${scores.total}/${QUESTIONS.length} | Strikes: ${examState.strikes}/${MAX_STRIKES} | Status: ${examState.terminated ? "TERMINATED" : examState.completed ? "COMPLETED" : "IN PROGRESS"}`;
+        }
+
+        function teacherClearStrikesOnly() {
+            if (!examState) {
+                showTeacherFeedback("teacher-reset-feedback", false, "No active student session to modify.");
+                return;
+            }
+            examState.strikes = 0;
+            examState.terminated = false;
+            if (Object.keys(examState.answers).length < QUESTIONS.length) {
+                examState.completed = false;
+            }
+            saveSession();
+            updateTeacherSessionSummary();
+            showTeacherFeedback("teacher-reset-feedback", true, "Strikes cleared to 0/3 and active exam unlocked.");
+            enterExamView();
+        }
+
+        function teacherFullResetStudent() {
+            if (!examState) {
+                showTeacherFeedback("teacher-reset-feedback", false, "No active student session to reset.");
+                return;
+            }
+            examState = createFreshSession(examState.studentName, examState.studentEmail, 1, false);
+            saveSession();
+            updateTeacherSessionSummary();
+            showTeacherFeedback("teacher-reset-feedback", true, "Full reset applied: Attempt 1 of 2, Question 1, 0 Strikes.");
+            enterExamView();
+        }
+
+        function renderTeacherResultsTable() {
+            const container = document.getElementById("teacher-results-table-container");
+            const countSpan = document.getElementById("teacher-log-count");
+            let list = [];
+            try {
+                list = JSON.parse(localStorage.getItem(STORAGE_KEY_RESULTS) || "[]");
+            } catch (e) {
+                list = [];
+            }
+            countSpan.textContent = list.length;
+
+            if (list.length === 0) {
+                container.innerHTML = `<div class="p-4 text-center text-slate-500">No completed submissions logged on this device yet.</div>`;
+                return;
+            }
+
+            const rows = list
+                .map(
+                    (r) => `
+                    <tr class="border-t border-slate-200">
+                        <td class="p-2.5 font-semibold text-slate-800">${r.studentName}<div class="text-[10px] text-slate-500 font-mono">${r.studentEmail}</div></td>
+                        <td class="p-2.5 font-extrabold text-indigo-700">${r.score}/${r.total} (${r.percentage}%)</td>
+                        <td class="p-2.5 text-[11px] font-mono">S1:${r.sec1} S2:${r.sec2} S3:${r.sec3} S4:${r.sec4} S5:${r.sec5} S6:${r.sec6}</td>
+                        <td class="p-2.5">${r.strikes}/3</td>
+                        <td class="p-2.5"><span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                            r.status.includes("TERMINATED") ? "bg-rose-100 text-rose-800" : "bg-emerald-100 text-emerald-800"
+                        }">${r.status}</span></td>
+                    </tr>
+                `
+                )
+                .join("");
+
+            container.innerHTML = `
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-slate-100 text-slate-600 uppercase text-[10px]">
+                            <tr>
+                                <th class="p-2.5">Student</th>
+                                <th class="p-2.5">Score</th>
+                                <th class="p-2.5">Sections</th>
+                                <th class="p-2.5">Strikes</th>
+                                <th class="p-2.5">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>${rows}</tbody>
+                    </table>
+                </div>
+            `;
+        }
+
+        function clearLocalResultsLog() {
+            localStorage.removeItem(STORAGE_KEY_RESULTS);
+            renderTeacherResultsTable();
+        }
+
+        function exportResultsToCSV() {
+            let list = [];
+            try {
+                list = JSON.parse(localStorage.getItem(STORAGE_KEY_RESULTS) || "[]");
+            } catch (e) {
+                list = [];
+            }
+
+            const headers = [
+                "Timestamp",
+                "Student Name",
+                "Student Email",
+                "Attempt",
+                "Score",
+                "Total",
+                "Percentage",
+                "Sec 1 Flags",
+                "Sec 2 Body Parts",
+                "Sec 3 Dia Muertos",
+                "Sec 4 Oraciones",
+                "Sec 5 Me Gusta",
+                "Sec 6 Me Duele",
+                "Strikes",
+                "Status"
+            ];
+
+            const csvRows = [headers.join(",")];
+            list.forEach((r) => {
+                csvRows.push(
+                    [
+                        `"${r.timestamp}"`,
+                        `"${r.studentName}"`,
+                        `"${r.studentEmail}"`,
+                        r.attempt,
+                        r.score,
+                        r.total,
+                        `${r.percentage}%`,
+                        r.sec1,
+                        r.sec2,
+                        r.sec3,
+                        r.sec4,
+                        r.sec5,
+                        r.sec6,
+                        r.strikes,
+                        `"${r.status}"`
+                    ].join(",")
+                );
+            });
+
+            const blob = new Blob([csvRows.join("\n")], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `spanish_mastery_40q_gradebook_${new Date().toISOString().slice(0, 10)}.csv`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // =========================================================================
+        // 11. INITIALIZATION ON PAGE LOAD
+        // =========================================================================
+        window.addEventListener("DOMContentLoaded", () => {
+            updateEndpointIndicators();
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.getVoices();
+            }
+            const saved = loadSession();
+            if (saved) {
+                examState = saved;
+                enterExamView();
+            }
+        });
+    </script>
+</body>
+</html>
